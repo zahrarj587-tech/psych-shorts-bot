@@ -7,3 +7,4 @@ output/*.srt
 *.tmp
 output/
 data/ideas.json
+scripts/build_video.py.bak
