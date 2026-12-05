@@ -33,13 +33,16 @@ def run(cmd, cwd):
 def new_engine(idea: dict, out_mp4: Path) -> None:
     idea_id = idea["id"]
     baked = ENGINE / "baked" / f"{idea_id}.json"
-    if not baked.exists():
-        raise RuntimeError(f"no baked plan for idea {idea_id}")
     script = idea["script"].strip()
     sents = [s for s in re.split(SPLIT, script) if s.strip()]
-    plan = json.loads(baked.read_text(encoding="utf-8"))
-    if len(plan) != len(sents):
-        raise RuntimeError(f"baked plan has {len(plan)} lines, script has {len(sents)}")
+    plan = idea.get("plan") if isinstance(idea.get("plan"), list) else None
+    if plan is not None and len(plan) != len(sents):
+        plan = None
+    if plan is None and baked.exists():
+        plan = json.loads(baked.read_text(encoding="utf-8"))
+        if len(plan) != len(sents):
+            raise RuntimeError(f"baked plan has {len(plan)} lines, script has {len(sents)}")
+    # scene plan: from the idea (generated runs), else the baked plan, else mapper.py keyword plan
     work = OUTPUT_DIR / f"work_{idea_id}"
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
@@ -53,11 +56,14 @@ def new_engine(idea: dict, out_mp4: Path) -> None:
         voice = VOICES[idea_id % len(VOICES)]
         py = sys.executable
         run([py, ENGINE / "make_audio.py", "script.txt", voice], work)
-        (work / "mapper.log").write_text("")
-        run([py, ENGINE / "mapper.py"], work)
+        if plan is not None:
+            (work / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+        else:
+            (work / "mapper.log").write_text("")
+            run([py, ENGINE / "mapper.py"], work)
         pl = json.loads((work / "plan.json").read_text(encoding="utf-8"))
-        if not all(p.get("why") == "baked" for p in pl):
-            raise RuntimeError("mapper did not use the baked plan")
+        if len(pl) != len(sents):
+            raise RuntimeError(f"plan has {len(pl)} scenes for {len(sents)} sentences")
         run([py, ENGINE / "sfx_gen.py"], work)
         dur = json.loads((work / "timing.json").read_text())["duration"]
         run([py, ENGINE / "bed.py", dur], work)
