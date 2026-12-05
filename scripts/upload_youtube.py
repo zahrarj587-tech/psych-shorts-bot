@@ -67,7 +67,11 @@ def upload_video():
     title = meta.get("title", current_idea.get("title", "Psychology Short"))
     description = meta.get("description", "")
     tags = meta.get("tags", [])
-    privacy = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private")
+    raw_privacy = os.environ.get("YOUTUBE_PRIVACY_STATUS", "private")
+    privacy = raw_privacy.strip().lower()
+    if privacy not in ("public", "private", "unlisted"):
+        print(f"ERROR: privacy status {raw_privacy!r} is not allowed. Use public, private or unlisted.")
+        sys.exit(1)
 
     youtube = get_authenticated_service()
 

@@ -10,6 +10,8 @@ on:
     inputs:
       privacy_status:
         description: 'Privacy status'
+        type: choice
+        options: [private, unlisted, public]
         default: 'private'
   schedule:
     - cron: '0 14 * * *'   # = 4م بتوقيت القاهرة تقريبًا
