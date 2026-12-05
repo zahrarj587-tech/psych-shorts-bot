@@ -424,11 +424,13 @@ def layer(fn, S_, u, d, P, alpha):
 def run_stage(t):
     j, S_ = states(t); u = t - A[j]; d = end_of(j) - A[j]; pl = PLAN[j]; P = pl.get("P", {})
     base = Image.new("RGBA", (1000 * S, 1000 * S), (0, 0, 0, 0))
-    fade_in = ease((u - .55) / .45) if j > 0 else ease(u / .4)
+    # overlapping handover: the outgoing strokes fade out while the incoming ones are already fading in,
+    # so there is never a frame with nothing on the stage
+    fade_in = ease(u / .28) if j > 0 else ease(u / .4)
     ims = []
-    if j > 0 and u < .45:
+    if j > 0 and u < .42:
         pp = PLAN[j - 1]; dp = end_of(j - 1) - A[j - 1]
-        if pp["layout"] != pl["layout"] or pp.get("P") != P: ims.append(layer(OV[pp["layout"]], S_, dp + u, dp + 5, pp.get("P", {}), 1 - ease(u / .35)))
+        if pp["layout"] != pl["layout"] or pp.get("P") != P: ims.append(layer(OV[pp["layout"]], S_, dp + u, dp + 5, pp.get("P", {}), 1 - ease(u / .42)))
     if fade_in > 0: ims.append(layer(OV[pl["layout"]], S_, u, d, P, fade_in))
     under = pl["layout"] in ("curve", "curve_counter")
     if under:
@@ -443,25 +445,32 @@ def frame(t):
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = R.ImageDraw.Draw(ov)
     od.rounded_rectangle([90, 96, 990, 102], radius=3, fill=(255, 255, 255, 34)); pw = int(900 * clamp(t / DUR))
     if pw > 6: od.rounded_rectangle([90, 96, 90 + pw, 102], radius=3, fill=(*AMB, 255))
-    u = t - A[i]; HT = .45
-    heads = [(i, ease(u / (HT * .6)) if i > 0 else 1.0, 0)]
-    if i > 0 and u < HT: heads = [(i - 1, 1 - ease(u / (HT * .5)), -1), (i, ease((u - HT * .35) / (HT * .65)), 1)]
+    u = t - A[i]; HT = .34
+    heads = [(i, ease(u / (HT * .45)) if i > 0 else 1.0, 0)]
+    if i > 0 and u < HT: heads = [(i - 1, 1 - ease(u / (HT * .34)), -1), (i, ease((u - HT * .10) / (HT * .55)), 1)]
     for (j, al, sg) in heads:
         a = int(255 * clamp(al)); off = int(sg * 24 * (1 - al) * (1 if sg > 0 else -1) * -1) if sg else 0
         spaced(od, W // 2, 196 + off, PLAN[j]["kicker"], font(26, "md"), (*AMB, a), 7); spaced(od, W // 2, 262 + off, PLAN[j]["label"], font(66, "bd"), (*LT, a), -1.5)
-    s = SEN[i]; fc = font(58, "sb"); ch = [[]]
-    for w in s["words"]:
-        if len(ch[-1]) >= 4 or (ch[-1] and ch[-1][-1][2].endswith(",")) or (ch[-1] and fc.getlength(" ".join(x[2] for x in ch[-1] + [w])) > 860): ch.append([])
-        ch[-1].append(w)
-    cur = None
+    fc = font(58, "sb")
+    def chunks(sen):
+        ch = [[]]
+        for w in sen["words"]:
+            if len(ch[-1]) >= 4 or (ch[-1] and ch[-1][-1][2].endswith(",")) or (ch[-1] and fc.getlength(" ".join(x[2] for x in ch[-1] + [w])) > 860): ch.append([])
+            ch[-1].append(w)
+        return ch
+    def paint(c, k0, mul=1.0, live=True):
+        x = W // 2 - fc.getlength(" ".join(x[2] for x in c)) / 2; yy = 1600 + int((1 - eo(k0)) * 14)
+        for w in c:
+            spoken = t >= w[0] - .02; isnow = live and spoken and t <= w[1] + .12
+            col = AMB if isnow else (LT if spoken else (150, 162, 186)); al = int(255 * k0 * (1.0 if spoken else .55) * mul)
+            od.text((x + 2, yy + 3), w[2], font=fc, fill=(0, 0, 0, int(150 * k0 * mul)), anchor="lm"); od.text((x, yy), w[2], font=fc, fill=(*col, al), anchor="lm"); x += fc.getlength(w[2] + " ")
+    # caption handover: the old line fades out under the new one instead of disappearing first
+    if i > 0 and u < .17:
+        prev = chunks(SEN[i - 1])[-1]; paint(prev, 1.0, 1 - ease(u / .17), False)
+    ch = chunks(SEN[i]); cur = None
     for c in ch:
         if t >= c[0][0] - .05: cur = c
-    if cur is not None:
-        x = W // 2 - fc.getlength(" ".join(x[2] for x in cur)) / 2; k0 = clamp((t - cur[0][0] + .05) / .18); yy = 1600 + int((1 - eo(k0)) * 14)
-        for w in cur:
-            spoken = t >= w[0] - .02; isnow = spoken and t <= w[1] + .12
-            col = AMB if isnow else (LT if spoken else (150, 162, 186)); al = int(255 * k0 * (1.0 if spoken else .55))
-            od.text((x + 2, yy + 3), w[2], font=fc, fill=(0, 0, 0, int(150 * k0)), anchor="lm"); od.text((x, yy), w[2], font=fc, fill=(*col, al), anchor="lm"); x += fc.getlength(w[2] + " ")
+    if cur is not None: paint(cur, clamp((t - cur[0][0] + .05) / .12))
     im = Image.alpha_composite(im, ov).convert("RGB"); fo = ease((t - (DUR - 1.0)) / 1.0)
     if fo > 0: im = Image.blend(im, Image.new("RGB", (W, H), (4, 6, 14)), fo)
     return im
