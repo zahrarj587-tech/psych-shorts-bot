@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "THE HANDSHAKE",
+  "P": {},
+  "why": "baked",
+  "sent": "Your handshake can establish dominance or submission before you even speak."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "PALM DOWN, POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "A firm handshake with palm facing down is a power move."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "PALM UP, SUBMISSION",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "A handshake with palm facing up is submissive."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "KEEP IT VERTICAL",
+  "P": {},
+  "why": "baked",
+  "sent": "To project confidence, keep your hand vertical and match their grip strength."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "HOLD EYE CONTACT",
+  "P": {},
+  "why": "baked",
+  "sent": "Eye contact during the handshake is crucial."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT SETS THE TONE",
+  "P": {},
+  "why": "baked",
+  "sent": "It sets the tone for the entire interaction."
+ }
+]

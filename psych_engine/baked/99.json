@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "THE ZEIGARNIK EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "The Zeigarnik Effect is why you remember incomplete tasks better than completed ones."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE PROBLEM",
+  "label": "WHY YOU CAN'T SLEEP",
+  "P": {},
+  "why": "baked",
+  "sent": "It's why you can't sleep when you have a pending assignment."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "BRAINS HATE OPEN LOOPS",
+  "P": {},
+  "why": "baked",
+  "sent": "The brain hates open loops."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE FIX",
+  "label": "WRITE DOWN THE TASK",
+  "P": {},
+  "why": "baked",
+  "sent": "To get rid of the anxiety, write down the task."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "CLOSE THE LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Close the loop on paper, and your brain will release it."
+ }
+]

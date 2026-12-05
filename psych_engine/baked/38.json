@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "'I'M TOO BUSY' IS A LIE",
+  "P": {},
+  "why": "baked",
+  "sent": "Saying 'I am too busy' is a lie."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE PROBLEM",
+  "label": "IT'S NOT A PRIORITY",
+  "P": {},
+  "why": "baked",
+  "sent": "It's just a polite way of saying 'it's not a priority.' We all have 24 hours."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE IDEA",
+  "label": "24 HOURS EACH",
+  "P": {},
+  "why": "baked",
+  "sent": "The successful people just use theirs better."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "STOP USING BUSYNESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop using busyness as an excuse to hide your lack of priorities."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "OWN YOUR TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "Own your time."
+ }
+]

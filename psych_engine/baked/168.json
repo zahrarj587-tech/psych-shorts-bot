@@ -1,0 +1,46 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "MAKE MONEY WORK",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Rich people don't work for money; they make their money work for them."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE PROBLEM",
+  "label": "ASSETS OVER LIABILITIES",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "They invest in assets, not liabilities."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "DELAY GRATIFICATION",
+  "P": {},
+  "why": "baked",
+  "sent": "They delay gratification."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE FIX",
+  "label": "CHANGE YOUR MONEY VIEW",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to be rich, change your relationship with money."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "MONEY IS A TOOL",
+  "P": {},
+  "why": "baked",
+  "sent": "It's not something you spend; it's a tool to build freedom."
+ }
+]

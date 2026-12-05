@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "GUILT AS CONTROL",
+  "P": {},
+  "why": "baked",
+  "sent": "Manipulators use guilt to control you."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE PROBLEM",
+  "label": "YOU CARRY THEIR FEELINGS",
+  "P": {},
+  "why": "baked",
+  "sent": "They make you feel responsible for their happiness or sadness."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE IDEA",
+  "label": "AN INVISIBLE CAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "'If you loved me, you would do this.' It's an invisible cage."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "STOP PROVING YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop proving yourself."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "BOUNDARIES AREN'T GUILT",
+  "P": {},
+  "why": "baked",
+  "sent": "Healthy people don't make you feel guilty for setting boundaries."
+ }
+]

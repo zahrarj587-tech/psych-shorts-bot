@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "door",
+  "kicker": "THE HOOK",
+  "label": "REINVENT YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "You can reinvent yourself at any time."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "CHANGE YOUR IDENTITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Change your identity first."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "ACTIONS WILL FOLLOW",
+  "P": {},
+  "why": "baked",
+  "sent": "When you change your identity, your actions will follow."
+ }
+]

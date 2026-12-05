@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "FEAR RUNS DEEP",
+  "P": {},
+  "why": "baked",
+  "sent": "Most of our anxiety and fear comes from a deep-seated fear of death."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "HIDING FROM THE TRUTH",
+  "P": {},
+  "why": "baked",
+  "sent": "We build our lives, our careers, and our egos to hide from the ultimate reality."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "FACE YOUR MORTALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Acknowledge your mortality."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "LIVE WITH MEANING",
+  "P": {},
+  "why": "baked",
+  "sent": "Use the fear of death to motivate you to live a meaningful life."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE FIX",
+  "label": "MEMENTO MORI",
+  "P": {},
+  "why": "baked",
+  "sent": "Memento Mori."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "REMEMBER YOU MUST DIE",
+  "P": {},
+  "why": "baked",
+  "sent": "Remember you must die."
+ }
+]

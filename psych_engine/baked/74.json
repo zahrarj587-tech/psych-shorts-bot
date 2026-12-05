@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "THE SLOT MACHINE TRAP",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Intermittent reinforcement is a psychological trap used in slot machines."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "TOXIC PEOPLE USE IT",
+  "P": {},
+  "why": "baked",
+  "sent": "It's also used by toxic people."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "LOVE, THEN PULL AWAY",
+  "P": {},
+  "why": "baked",
+  "sent": "They give you love, then pull away."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "THE TRAUMA BOND",
+  "P": {},
+  "why": "baked",
+  "sent": "The unpredictable cycle of affection and neglect creates a trauma bond."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "CHASING THE NEXT HIGH",
+  "P": {},
+  "why": "baked",
+  "sent": "You stay because you are chasing the next high."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE FIX",
+  "label": "SPOT THE PATTERN",
+  "P": {},
+  "why": "baked",
+  "sent": "Recognize the pattern."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "CONSISTENT LOVE IS REAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Consistent love is the only real love."
+ }
+]

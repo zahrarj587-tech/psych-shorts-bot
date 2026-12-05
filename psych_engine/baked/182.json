@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "GRIEF IS NOT LINEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "Grief is not linear."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE PROBLEM",
+  "label": "A ROLLER COASTER",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a roller coaster."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "DON'T SUPPRESS THE PAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't suppress the pain."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "THE WAY OUT IS THROUGH",
+  "P": {},
+  "why": "baked",
+  "sent": "The only way out of grief is through it."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE FIX",
+  "label": "NUMB PAIN, NUMB JOY",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you numb the pain, you numb the joy too."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "HEALING TAKES TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "Healing takes time."
+ }
+]

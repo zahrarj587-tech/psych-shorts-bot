@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "YES TO THEM, NO TO YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Every time you say yes to someone else, you are saying no to yourself."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "BUILD BOUNDARIES",
+  "P": {},
+  "why": "baked",
+  "sent": "If you don't build boundaries, people will use you."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "NO IS SELF-PRESERVATION",
+  "P": {},
+  "why": "baked",
+  "sent": "Saying no is self-preservation."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEY RESPECT YOUR LIMITS",
+  "P": {},
+  "why": "baked",
+  "sent": "The people who respect you will respect your boundaries."
+ }
+]

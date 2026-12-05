@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "A CHAOTIC UNIVERSE",
+  "P": {},
+  "why": "baked",
+  "sent": "The universe is chaotic and meaningless."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "WE ASSIGN MEANING",
+  "P": {},
+  "why": "baked",
+  "sent": "We are the ones who assign meaning to it."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "EMBRACE THE ABSURD",
+  "P": {},
+  "why": "baked",
+  "sent": "Embrace the absurd."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "CREATE YOUR OWN MEANING",
+  "P": {},
+  "why": "baked",
+  "sent": "Create your own meaning."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "LIVE WITH PASSION",
+  "P": {},
+  "why": "baked",
+  "sent": "Live your life with passion, despite the chaos."
+ }
+]

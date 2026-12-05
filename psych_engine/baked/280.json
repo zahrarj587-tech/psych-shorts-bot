@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "PAIN TIMES RESISTANCE",
+  "P": {},
+  "why": "baked",
+  "sent": "Suffering = Pain x Resistance."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "PAIN IS INEVITABLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Pain is inevitable."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "RESISTANCE IS OPTIONAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Resistance is optional."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP FIGHTING REALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "When you stop fighting reality, you end the suffering."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "ACCEPT IT AS IT IS",
+  "P": {},
+  "why": "baked",
+  "sent": "Accept the situation exactly as it is."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEN YOU CAN CHANGE IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Then you can change it."
+ }
+]

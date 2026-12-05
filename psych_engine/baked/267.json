@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "WE ALL WEAR A PERSONA",
+  "P": {},
+  "why": "baked",
+  "sent": "Carl Jung said we all wear a persona, a mask to face the world."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "YOU FORGET YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "But if you wear the mask too long, you forget who you are underneath."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "TAKE THE MASK OFF",
+  "P": {},
+  "why": "baked",
+  "sent": "Take the mask off when you are alone."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "FIND YOUR TRUE SELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Discover your true self."
+ }
+]

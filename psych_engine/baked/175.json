@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "PAID FOR VALUE",
+  "P": {},
+  "why": "baked",
+  "sent": "You are paid based on the value you bring to the market."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "STOP COMPLAINING",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop complaining about your boss."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "LEARN A RICH SKILL",
+  "P": {},
+  "why": "baked",
+  "sent": "Learn a high-income skill."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE TAKEAWAY",
+  "label": "PAID WHAT YOU'RE WORTH",
+  "P": {},
+  "why": "baked",
+  "sent": "The market will pay you exactly what you are worth."
+ }
+]

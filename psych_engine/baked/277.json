@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "YOU'RE NOT LAZY",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not lazy; your brain is exhausted."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "STRESS OVERLOADS YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Chronic stress overloads your nervous system."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE IDEA",
+  "label": "REGULATE YOUR NERVES",
+  "P": {},
+  "why": "baked",
+  "sent": "You must regulate your nervous system."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "BREATHE, COLD, REST",
+  "P": {},
+  "why": "baked",
+  "sent": "Deep breathing, cold showers, and rest."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE TAKEAWAY",
+  "label": "POUR FROM A FULL CUP",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot pour from an empty cup."
+ }
+]

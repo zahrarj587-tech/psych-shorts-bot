@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "A PROMISE IS A PACT",
+  "P": {},
+  "why": "baked",
+  "sent": "When you make a promise to someone, you create an expectation."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "BREAK IT, LOSE TRUST",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "But if you break it, you destroy trust."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "BROKEN PROMISES HURT",
+  "P": {},
+  "why": "baked",
+  "sent": "The brain processes broken promises as a threat."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "KEEP YOUR WORD",
+  "P": {},
+  "why": "baked",
+  "sent": "Keep your word."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "INTEGRITY IS CURRENCY",
+  "P": {},
+  "why": "baked",
+  "sent": "Integrity is the most valuable currency you have."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DON'T OVERPROMISE",
+  "P": {},
+  "why": "baked",
+  "sent": "If you can't deliver, don't promise."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOUR REPUTATION",
+  "P": {},
+  "why": "baked",
+  "sent": "Your reputation depends on it."
+ }
+]

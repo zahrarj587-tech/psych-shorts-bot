@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "ATTRACTED TO THE CLOSE",
+  "P": {},
+  "why": "baked",
+  "sent": "We are attracted to people who are physically close to us."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "THE PROXIMITY EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Proximity Effect."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "SEEING MORE, LIKING MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "The more we see someone, the more we like them, even if we didn't initially."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE IDEA",
+  "label": "MERE EXPOSURE",
+  "P": {},
+  "why": "baked",
+  "sent": "The mere exposure effect."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "BE AROUND CONSISTENTLY",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to win someone over, be around them consistently."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "PRESENCE IS POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "Presence is power."
+ }
+]

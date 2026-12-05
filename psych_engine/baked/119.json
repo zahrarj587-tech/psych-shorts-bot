@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "A REAL SMILE",
+  "P": {},
+  "why": "baked",
+  "sent": "A real smile involves the eyes, not just the mouth."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THE DUCHENNE SMILE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is called the Duchenne smile."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE IDEA",
+  "label": "CROW'S FEET TELL",
+  "P": {},
+  "why": "baked",
+  "sent": "When someone is genuinely happy, the muscles around their eyes contract, creating crow's feet."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THE POLITE FAKE SMILE",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone smiles with just their mouth, it's a polite fake smile."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE FIX",
+  "label": "HIDDEN EMOTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "They are hiding their true emotions."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "LOOK AT THE EYES",
+  "P": {},
+  "why": "baked",
+  "sent": "Look closely at the eyes."
+ }
+]

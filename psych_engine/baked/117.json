@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "CROSSED ARMS",
+  "P": {},
+  "why": "baked",
+  "sent": "Crossing your arms is a defensive posture."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "A PHYSICAL BARRIER",
+  "P": {},
+  "why": "baked",
+  "sent": "It creates a physical barrier between you and the other person."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "UNEASY OR DISAGREEING",
+  "P": {},
+  "why": "baked",
+  "sent": "It means they are feeling uncomfortable, closed off, or disagreeing with what you are saying."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE FIX",
+  "label": "CHANGE YOUR APPROACH",
+  "P": {},
+  "why": "baked",
+  "sent": "If you see this, change your approach."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "ASK AN OPEN QUESTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Ask them an open question to break their defensive stance."
+ }
+]

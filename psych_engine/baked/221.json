@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "YOU CAN'T CHEAT SLEEP",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot cheat sleep."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "LESS THAN 7 HOURS",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you sleep less than 7 hours, your cognitive performance drops drastically."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP BRAGGING ABOUT IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop bragging about how little you sleep."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE FIX",
+  "label": "NOT A BADGE OF HONOR",
+  "P": {},
+  "why": "baked",
+  "sent": "It's not a badge of honor."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE TAKEAWAY",
+  "label": "SLEEP IS YOUR EDGE",
+  "P": {},
+  "why": "baked",
+  "sent": "Sleep is your competitive advantage."
+ }
+]

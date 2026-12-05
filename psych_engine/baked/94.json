@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "SUCCESS HAS A PRICE",
+  "P": {},
+  "why": "baked",
+  "sent": "Success comes with a price."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "LOVED FOR WHAT YOU HAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "The most successful people often struggle to find partners who love them for who they are, not for what they have."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "LOOKING FOR A LIFESTYLE",
+  "P": {},
+  "why": "baked",
+  "sent": "They attract people who are looking for a lifestyle, not a connection."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "SHOW VULNERABILITY",
+  "P": {},
+  "why": "baked",
+  "sent": "If you are successful and lonely, stop showing your wealth and show your vulnerability."
+ }
+]

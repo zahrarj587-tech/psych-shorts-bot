@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "A MICRO-EXPRESSION",
+  "P": {},
+  "why": "baked",
+  "sent": "A slight curl of the upper lip or a quick flare of the nostrils are micro-expressions of disgust."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "OVER IN A FRACTION",
+  "P": {},
+  "why": "baked",
+  "sent": "They happen in a fraction of a second, but they reveal a person's true feelings."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THEY'RE JUDGING YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone shows this when you speak, they are judging you."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "DON'T IGNORE THE SIGN",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't ignore these signs."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "ADDRESS IT OR LEAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Address the tension or remove yourself from the situation."
+ }
+]

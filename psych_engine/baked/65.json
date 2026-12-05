@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "REAL CONFIDENCE IS QUIET",
+  "P": {},
+  "why": "baked",
+  "sent": "True confidence is quiet."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "INSECURITY IS LOUD",
+  "P": {},
+  "why": "baked",
+  "sent": "Insecurity is loud."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "BRAGGING HIDES DOUBT",
+  "P": {},
+  "why": "baked",
+  "sent": "People who constantly brag, put others down, and seek validation are usually deeply insecure."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THEY OVERCOMPENSATE",
+  "P": {},
+  "why": "baked",
+  "sent": "They are overcompensating."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "IGNORE THE NOISE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't be intimidated by their noise."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "REAL POWER IS SILENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Real power is silent."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "BUILD YOUR OWN EMPIRE",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus on building your own empire."
+ }
+]

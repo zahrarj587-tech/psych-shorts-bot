@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "WORTH TIED TO MONEY",
+  "P": {},
+  "why": "baked",
+  "sent": "Many people tie their self-worth to their bank account."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "THIS IS DANGEROUS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is dangerous."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "YOU ARE NOT YOUR MONEY",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not your money."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "BUILD CHARACTER, HEALTH",
+  "P": {},
+  "why": "baked",
+  "sent": "Cultivate your character, your health, and your relationships."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE REAL CURRENCIES",
+  "P": {},
+  "why": "baked",
+  "sent": "Those are the real currencies of life."
+ }
+]

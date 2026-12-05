@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "THE BYSTANDER EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "The more people present, the less likely anyone is to help."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE PROBLEM",
+  "label": "THE BYSTANDER EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the bystander effect."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE IDEA",
+  "label": "RESPONSIBILITY SPREADS",
+  "P": {},
+  "why": "baked",
+  "sent": "Responsibility is diffused."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "POINT TO ONE PERSON",
+  "P": {},
+  "why": "baked",
+  "sent": "To get help in a crowd, point to a specific person and ask them directly."
+ }
+]

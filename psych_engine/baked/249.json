@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "TOXIC POSITIVITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Toxic positivity is telling people to just be happy when they are hurting."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "IT'S OKAY TO FEEL SAD",
+  "P": {},
+  "why": "baked",
+  "sent": "It's okay to feel sad."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "REAL OVER FAKE",
+  "P": {},
+  "why": "baked",
+  "sent": "Real emotions are better than fake smiles."
+ }
+]

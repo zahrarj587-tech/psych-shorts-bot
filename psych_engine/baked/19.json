@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "THE HALO EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "We assume attractive people are also smart, kind, and trustworthy."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "THE HALO EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Halo Effect."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "ONE TRAIT COLORS ALL",
+  "P": {},
+  "why": "baked",
+  "sent": "Our brains create a positive impression based on one good trait and apply it to everything else."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE FIX",
+  "label": "IT SKEWS HIRING, DATING",
+  "P": {},
+  "why": "baked",
+  "sent": "This cognitive bias affects hiring, dating, and justice."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "LOOK AT TRUE CHARACTER",
+  "P": {},
+  "why": "baked",
+  "sent": "Be careful not to let one good quality blind you to someone's true character."
+ }
+]

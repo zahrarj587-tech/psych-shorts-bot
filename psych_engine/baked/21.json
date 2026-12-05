@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "LOSS AVERSION",
+  "P": {},
+  "why": "baked",
+  "sent": "The pain of losing is twice as powerful as the pleasure of winning."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "LOSS AVERSION",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Loss Aversion."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "AVOID LOSS AT ALL COSTS",
+  "P": {},
+  "why": "baked",
+  "sent": "Our brains are wired to avoid loss at all costs."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE FIX",
+  "label": "STUCK IN LOSING BETS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is why we stay in bad relationships or hold onto losing investments."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "LOSS AS A LESSON",
+  "P": {},
+  "why": "baked",
+  "sent": "To make better decisions, you must reframe loss as an opportunity to learn rather than a threat."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "steps",
+  "kicker": "THE HOOK",
+  "label": "THE GOAL GRADIENT EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "We are more motivated as we get closer to a goal."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE PROBLEM",
+  "label": "THE GOAL GRADIENT EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Goal Gradient Effect."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "LOWER THE BARRIER",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to build a habit, lower the barrier to entry."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "MAKE IT TOO EASY",
+  "P": {},
+  "why": "baked",
+  "sent": "Make it so easy you can't say no."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE FIX",
+  "label": "MOMENTUM TAKES OVER",
+  "P": {},
+  "why": "baked",
+  "sent": "Once you start, the momentum will carry you."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "REDUCE THE FRICTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Reduce the friction, and the goal becomes easier to reach."
+ }
+]

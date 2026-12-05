@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "ENERGY VAMPIRES",
+  "P": {},
+  "why": "baked",
+  "sent": "Some people are emotional vampires."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "THEY DRAIN YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "They drain your energy, complain endlessly, and never listen to you."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE IDEA",
+  "label": "THEY FEED ON EMPATHY",
+  "P": {},
+  "why": "baked",
+  "sent": "They feed on your empathy."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "EXHAUSTED AFTER",
+  "P": {},
+  "why": "baked",
+  "sent": "After a conversation with them, you feel exhausted and depressed."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "PROTECT YOUR ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Protect your energy."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "TAKERS VS GIVERS",
+  "P": {},
+  "why": "baked",
+  "sent": "Limit your time with people who only take and never give."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOUR MENTAL HEALTH FIRST",
+  "P": {},
+  "why": "baked",
+  "sent": "Your mental health is more important."
+ }
+]

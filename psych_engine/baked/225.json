@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "CONCRETE BOXES",
+  "P": {},
+  "why": "baked",
+  "sent": "We are stuck in concrete boxes."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE PROBLEM",
+  "label": "NATURE IS THE ANTIDOTE",
+  "P": {},
+  "why": "baked",
+  "sent": "Nature is the antidote."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "20 MINUTES LOWERS STRESS",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Just 20 minutes in nature lowers cortisol levels and reduces stress."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "GO FOR A WALK",
+  "P": {},
+  "why": "baked",
+  "sent": "Go for a walk."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "TOUCH THE GRASS",
+  "P": {},
+  "why": "baked",
+  "sent": "Touch the grass."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE TAKEAWAY",
+  "label": "MADE FOR NATURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain evolved in nature, not in traffic."
+ }
+]

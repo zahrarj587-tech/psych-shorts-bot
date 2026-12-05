@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "loop",
+  "kicker": "THE HOOK",
+  "label": "THE HABIT LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Every habit has a loop: Cue, Routine, Reward."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "BREAK THE HABIT",
+  "P": {},
+  "why": "baked",
+  "sent": "To break a bad habit, you don't need willpower."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE METHOD",
+  "label": "SWAP THE ROUTINE",
+  "P": {},
+  "why": "baked",
+  "sent": "You need to change the routine while keeping the cue and the reward."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE EXAMPLE",
+  "label": "A DIFFERENT ROUTINE",
+  "P": {},
+  "why": "baked",
+  "sent": "If you eat junk food when you're bored (cue), find a different routine."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "GO FOR A WALK",
+  "P": {},
+  "why": "baked",
+  "sent": "Go for a walk."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE GOAL",
+  "label": "REPLACE, DON'T REMOVE",
+  "P": {},
+  "why": "baked",
+  "sent": "The goal is to replace the bad habit with a good one."
+ }
+]

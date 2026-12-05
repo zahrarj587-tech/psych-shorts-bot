@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "LOSING HURTS MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "Losing ten dollars hurts more than finding ten dollars feels good."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "LOSSES WEIGH DOUBLE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is loss aversion, and it means your brain weighs losses about twice as heavily as equivalent gains."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "HOLDING ON TOO LONG",
+  "P": {},
+  "why": "baked",
+  "sent": "That's why you hold onto bad investments and bad situations longer than logic says you should."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "NAME WHAT YOU FEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "Name what you're actually afraid to lose, and the fear gets easier to question."
+ }
+]

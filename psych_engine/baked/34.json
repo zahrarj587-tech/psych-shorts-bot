@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "THE CALLS YOU IGNORE",
+  "P": {},
+  "why": "baked",
+  "sent": "Every day you ignore your parents' calls, they get older."
+ },
+ {
+  "layout": "timepass",
+  "kicker": "THE PROBLEM",
+  "label": "THEY'RE GETTING OLDER",
+  "P": {},
+  "why": "baked",
+  "sent": "You think you have all the time in the world to make things right."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "YOU DON'T HAVE FOREVER",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE FIX",
+  "label": "THE PHONE WILL STOP",
+  "P": {},
+  "why": "baked",
+  "sent": "One day, that phone will stop ringing."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "APPRECIATE THE TIME LEFT",
+  "P": {},
+  "why": "baked",
+  "sent": "Put down your phone, look at them, and appreciate the time you have left."
+ }
+]

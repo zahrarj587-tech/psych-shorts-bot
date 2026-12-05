@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "THE MULTITASKING MYTH",
+  "P": {},
+  "why": "baked",
+  "sent": "Multitasking is a myth."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "ONE COMPLEX TASK ONLY",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain cannot focus on two complex tasks at once."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "SWITCHING BURNS ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "It just switches rapidly between them, losing energy each time."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "CONTEXT SWITCHING",
+  "P": {},
+  "why": "baked",
+  "sent": "This is called context switching."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "LOWER IQ, MORE MISTAKES",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "It lowers your IQ and increases your mistakes."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "ONE THING AT A TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to be successful, do one thing at a time."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE TAKEAWAY",
+  "label": "DEEP WORK WINS",
+  "P": {},
+  "why": "baked",
+  "sent": "Deep work beats busy work every single time."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "FEARING PLANE CRASHES",
+  "P": {},
+  "why": "baked",
+  "sent": "You fear plane crashes more than car crashes, though cars are far deadlier."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "AVAILABILITY HEURISTIC",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Availability Heuristic."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "EASY EXAMPLES SKEW ODDS",
+  "P": {},
+  "why": "baked",
+  "sent": "We judge the likelihood of an event based on how easily examples come to mind."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE FIX",
+  "label": "NEWS MAKES DRAMA COMMON",
+  "P": {},
+  "why": "baked",
+  "sent": "News media makes dramatic events seem common."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "SEE REALITY CLEARLY",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't let vivid stories distort your sense of reality."
+ }
+]

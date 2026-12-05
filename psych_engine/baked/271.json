@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "COLD READING",
+  "P": {},
+  "why": "baked",
+  "sent": "Cold reading is the art of reading people without knowing them."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "CLOTHES, POSTURE, WORDS",
+  "P": {},
+  "why": "baked",
+  "sent": "Look at their clothes, their posture, their words."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "THEY TELL YOU ALL",
+  "P": {},
+  "why": "baked",
+  "sent": "They are telling you everything you need to know."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE TAKEAWAY",
+  "label": "OBSERVE MORE THAN SPEAK",
+  "P": {},
+  "why": "baked",
+  "sent": "Observe more than you speak."
+ }
+]

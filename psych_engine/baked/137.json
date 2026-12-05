@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "paths",
+  "kicker": "THE HOOK",
+  "label": "A LONELY PATH",
+  "P": {},
+  "why": "baked",
+  "sent": "Growth is a lonely path."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE COST",
+  "label": "LOSING FRIENDS",
+  "P": {},
+  "why": "baked",
+  "sent": "When you decide to improve your life, you will lose friends."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE COST",
+  "label": "OUTGROWING PEOPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "You will outgrow people who are comfortable staying average."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PUSHBACK",
+  "label": "THEY MOCK YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "They will mock you to bring you back down to their level."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE RULE",
+  "label": "DON'T LET THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't let them."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE CHOICE",
+  "label": "ALONE VS THE CROWD",
+  "P": {},
+  "why": "baked",
+  "sent": "It's better to be alone on the mountain than comfortable in the crowd."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE VIEW IS WORTH IT",
+  "P": {},
+  "why": "baked",
+  "sent": "The view at the top is worth the isolation."
+ }
+]

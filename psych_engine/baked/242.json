@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "ANGER HIJACKS YOUR BRAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "When anger rises, your brain is hijacked."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE PROBLEM",
+  "label": "STOP, BREATHE, COUNT",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop, breathe, and count to 10."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "DO NOT SPEAK",
+  "P": {},
+  "why": "baked",
+  "sent": "Do not speak."
+ },
+ {
+  "layout": "dial",
+  "kicker": "THE TAKEAWAY",
+  "label": "RESPOND, DON'T REACT",
+  "P": {},
+  "why": "baked",
+  "sent": "After 10 seconds, you can respond calmly instead of reacting stupidly."
+ }
+]

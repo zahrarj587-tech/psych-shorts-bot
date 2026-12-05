@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "LESS KNOWN, MORE SURE",
+  "P": {},
+  "why": "baked",
+  "sent": "The less you know about something, the more confident you feel doing it."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE PROBLEM",
+  "label": "DUNNING-KRUGER EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Dunning-Kruger effect, and real competence usually comes with more doubt, not less."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "SEE YOUR OWN GAPS",
+  "P": {},
+  "why": "baked",
+  "sent": "The skill required to do something well is often the same skill required to notice you're doing it badly."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "A WARNING SIGN",
+  "P": {},
+  "why": "baked",
+  "sent": "Confidence without competence is a warning sign, not a strength."
+ }
+]

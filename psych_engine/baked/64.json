@@ -1,0 +1,38 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "THE SLOT MACHINE TRAP",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Intermittent reinforcement is a psychological trap used in slot machines, and toxic relationships."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "LOVE, THEN NEGLECT",
+  "P": {},
+  "why": "baked",
+  "sent": "The unpredictable mix of love and neglect creates a trauma bond."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "CHASING THE NEXT HIGH",
+  "P": {},
+  "why": "baked",
+  "sent": "You stay because you are chasing the next high."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "JUST ENOUGH TO HOOK YOU",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "The good days are just enough to keep you hooked."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "BLAMING EVERYONE ELSE",
+  "P": {},
+  "why": "baked",
+  "sent": "You blame your boss, your parents, and your circumstances for your life."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "YOU ARE RESPONSIBLE",
+  "P": {},
+  "why": "baked",
+  "sent": "The hard truth is, you are the only one responsible."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "CHANGE YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot change the world, but you can change yourself."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "OWN YOUR MISTAKES",
+  "P": {},
+  "why": "baked",
+  "sent": "Own your mistakes."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOUR LIFE CHANGES",
+  "P": {},
+  "why": "baked",
+  "sent": "The moment you take extreme ownership, your life begins to change."
+ }
+]

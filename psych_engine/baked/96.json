@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "EGO DEPLETION",
+  "P": {},
+  "why": "baked",
+  "sent": "Ego depletion is the idea that willpower is a limited resource."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "SELF-CONTROL RUNS DOWN",
+  "P": {},
+  "why": "baked",
+  "sent": "When you use a lot of self-control, your ability to resist temptation decreases."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "JUNK FOOD AT NIGHT",
+  "P": {},
+  "why": "baked",
+  "sent": "That's why you eat junk food at night or get angry easily."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "TAKE CARE OF YOUR ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Take care of your energy."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE FIX",
+  "label": "DECIDE WHEN FRESH",
+  "P": {},
+  "why": "baked",
+  "sent": "Make important decisions when you are fresh and rested."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PROTECT YOUR WILLPOWER",
+  "P": {},
+  "why": "baked",
+  "sent": "Protect your willpower."
+ }
+]

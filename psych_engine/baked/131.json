@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "SILENCE IS POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "Silence is one of the most powerful tools in communication."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "PEOPLE RUSH TO FILL IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Most people rush to fill the silence."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE IDEA",
+  "label": "ANXIETY TALKS TOO MUCH",
+  "P": {},
+  "why": "baked",
+  "sent": "They talk too much out of anxiety."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE IDEA",
+  "label": "SILENCE DRAWS THEM OUT",
+  "P": {},
+  "why": "baked",
+  "sent": "If you stay silent after someone speaks, it forces them to elaborate."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "THOUGHTFUL AND CONFIDENT",
+  "P": {},
+  "why": "baked",
+  "sent": "It makes you seem thoughtful and confident."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE FIX",
+  "label": "THE FIRST TO SPEAK LOSES",
+  "P": {},
+  "why": "baked",
+  "sent": "In a negotiation, the first person to speak usually loses."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE TAKEAWAY",
+  "label": "MASTER THE PAUSE",
+  "P": {},
+  "why": "baked",
+  "sent": "Master the pause."
+ }
+]

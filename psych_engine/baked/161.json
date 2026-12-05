@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "WILLPOWER IS A MUSCLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Willpower is like a muscle."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "IT TIRES WITH USE",
+  "P": {},
+  "why": "baked",
+  "sent": "It gets tired when you use it too much."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "TRAIN IT TO GROW",
+  "P": {},
+  "why": "baked",
+  "sent": "But you can train it to become stronger."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "START WITH SMALL TASKS",
+  "P": {},
+  "why": "baked",
+  "sent": "Start with small tasks."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE IDEA",
+  "label": "BED, DISHES, ONE RESIST",
+  "P": {},
+  "why": "baked",
+  "sent": "Make your bed, do the dishes, resist one temptation a day."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE FIX",
+  "label": "DISCIPLINE GETS EASIER",
+  "P": {},
+  "why": "baked",
+  "sent": "The more you practice self-discipline, the easier it becomes."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "ONE SMALL WIN AT A TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "You build your willpower one small win at a time."
+ }
+]

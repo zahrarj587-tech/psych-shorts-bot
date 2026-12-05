@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "network",
+  "kicker": "THE HOOK",
+  "label": "YOUR FIVE PEOPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "You are the average of the five people you spend the most time with."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "LAZY FRIENDS, LAZY YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "If your friends are lazy and negative, you will be too."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "FIND YOUR TRIBE",
+  "P": {},
+  "why": "baked",
+  "sent": "Find a tribe that challenges you, inspires you, and lifts you up."
+ }
+]

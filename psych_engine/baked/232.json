@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "NOT RICH IN A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't get rich in one day."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "NOT FIT IN A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't get fit in one day."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "SMALL ACTIONS, REPEATED",
+  "P": {},
+  "why": "baked",
+  "sent": "Success is the result of small actions repeated over time."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "1% BETTER EVERY DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "If you improve by 1% every day, you will be 37 times better in a year."
+ }
+]

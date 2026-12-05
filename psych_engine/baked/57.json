@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "dial",
+  "kicker": "THE HOOK",
+  "label": "CONTROL YOUR REACTION",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot control what others do, but you can control your reaction."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "CARE, KEEP YOUR PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Emotional detachment doesn't mean you don't care; it means you don't let their actions dictate your peace."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "LET GO OF THE OUTCOME",
+  "P": {},
+  "why": "baked",
+  "sent": "Let go of the outcome."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "FOCUS ON YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus on yourself."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP NEEDING APPROVAL",
+  "P": {},
+  "why": "baked",
+  "sent": "The moment you stop needing their approval, you win."
+ }
+]

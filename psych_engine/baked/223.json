@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "card",
+  "kicker": "THE HOOK",
+  "label": "THE 21-DAY MYTH",
+  "P": {},
+  "why": "baked",
+  "sent": "They say it takes 21 days to build a habit."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE PROBLEM",
+  "label": "SCIENCE SAYS 66 DAYS",
+  "P": {},
+  "why": "baked",
+  "sent": "But science says it takes 66 days on average."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "START SMALL",
+  "P": {},
+  "why": "baked",
+  "sent": "Start small."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "MAKE IT TOO EASY",
+  "P": {},
+  "why": "baked",
+  "sent": "Make it so easy you can't fail."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "CONSISTENT BEATS INTENSE",
+  "P": {},
+  "why": "baked",
+  "sent": "Consistency is more important than intensity."
+ }
+]

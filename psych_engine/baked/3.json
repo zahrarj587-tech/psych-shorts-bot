@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "DON'T OVER-EXPLAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "If you explain everything immediately, people stop valuing your point."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE PROBLEM",
+  "label": "LEAVE SPACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Leaving space in a conversation makes others lean in and think deeper."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "OVER-EXPLAINING = DOUBT",
+  "P": {},
+  "why": "baked",
+  "sent": "Constant over-explaining often signals insecurity rather than certainty."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET SILENCE WORK",
+  "P": {},
+  "why": "baked",
+  "sent": "State your point calmly, pause, and let the silence do the work."
+ }
+]

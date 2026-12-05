@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "PERFECTION IS DELAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Perfectionism is procrastination disguised as high standards."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE PROBLEM",
+  "label": "WAITING FOR PERFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "You wait for the perfect moment, the perfect plan, the perfect words."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "PERFECT DOESN'T EXIST",
+  "P": {},
+  "why": "baked",
+  "sent": "But perfection doesn't exist."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "ACTION BEATS PERFECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Action beats perfection every time."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "DONE BEATS PERFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "Done is better than perfect."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE FIX",
+  "label": "LAUNCH, LEARN, ITERATE",
+  "P": {},
+  "why": "baked",
+  "sent": "Launch the project, make the mistake, learn, and iterate."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT WILL NEVER HAPPEN",
+  "P": {},
+  "why": "baked",
+  "sent": "If you wait until it's perfect, it will never happen."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "THE HEDONIC TREADMILL",
+  "P": {},
+  "why": "baked",
+  "sent": "The Hedonic Treadmill is the idea that we always return to a baseline level of happiness, regardless of what happens to us."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "A NEW CAR, THEN BORED",
+  "P": {},
+  "why": "baked",
+  "sent": "You buy a new car, you're happy for a week, then you adapt."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "YOU NEED ANOTHER",
+  "P": {},
+  "why": "baked",
+  "sent": "You need a new car."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE FIX",
+  "label": "WANT LESS",
+  "P": {},
+  "why": "baked",
+  "sent": "The key to happiness is not getting more; it's wanting less."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "PRACTICE GRATITUDE",
+  "P": {},
+  "why": "baked",
+  "sent": "Practice gratitude."
+ }
+]

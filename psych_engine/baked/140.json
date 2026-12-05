@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "YES TO THEM, NO TO YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Every time you say 'yes' to someone else, you are saying 'no' to yourself."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE PROBLEM",
+  "label": "YOUR TIME IS YOUR ASSET",
+  "P": {},
+  "why": "baked",
+  "sent": "Your time is your most valuable asset."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "BUILD BOUNDARIES",
+  "P": {},
+  "why": "baked",
+  "sent": "If you don't build boundaries, people will use you."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "NO IS SELF-PRESERVATION",
+  "P": {},
+  "why": "baked",
+  "sent": "Saying 'no' is not selfish; it's self-preservation."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "THEY RESPECT YOUR LIMITS",
+  "P": {},
+  "why": "baked",
+  "sent": "The people who respect you will respect your boundaries."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "CUT OFF THE REST",
+  "P": {},
+  "why": "baked",
+  "sent": "The ones who don't, are the ones you need to cut off anyway."
+ }
+]

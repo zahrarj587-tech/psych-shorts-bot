@@ -1,0 +1,28 @@
+[
+ {
+  "layout": "steps",
+  "kicker": "THE HOOK",
+  "label": "RESILIENCE IS GETTING UP",
+  "P": {},
+  "why": "baked",
+  "sent": "Resilience is how fast you get back up."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "LIFE KNOCKS YOU DOWN",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Life will knock you down."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "GET UP ONE MORE TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "The winners are the ones who get up one more time than they fall."
+ }
+]

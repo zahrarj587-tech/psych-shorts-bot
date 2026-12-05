@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "THE SILENT TREATMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Silent treatment is not just a reaction; it's a form of emotional abuse called Stonewalling."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "MAKING YOU BEG",
+  "P": {},
+  "why": "baked",
+  "sent": "It's designed to make you beg for their attention."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE IDEA",
+  "label": "POWER THROUGH SILENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "They withhold communication to maintain power and control."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "STOP CHASING",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop chasing."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "BE FINE WITH SILENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "Show them you are fine with the silence too."
+ }
+]

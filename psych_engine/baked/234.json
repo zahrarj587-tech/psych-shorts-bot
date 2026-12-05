@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "paths",
+  "kicker": "THE HOOK",
+  "label": "THE NEXT CONSEQUENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "Most people only think of the immediate consequence of their actions."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "THINK TWO STEPS AHEAD",
+  "P": {},
+  "why": "baked",
+  "sent": "The best thinkers think of the consequences of the consequences."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "PLAY THE LONG GAME",
+  "P": {},
+  "why": "baked",
+  "sent": "Always play the long game."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "BEYOND TODAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't just think about today."
+ }
+]

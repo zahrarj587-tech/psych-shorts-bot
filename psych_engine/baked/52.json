@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "BODY LANGUAGE BETRAYS",
+  "P": {},
+  "why": "baked",
+  "sent": "When people lie, their body language often betrays them."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "NOSE, EYES, BREATH",
+  "P": {},
+  "why": "baked",
+  "sent": "They might look up to their right, touch their nose, or suddenly change their breathing."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "INCONSISTENCY IS A TELL",
+  "P": {},
+  "why": "baked",
+  "sent": "But the biggest sign is inconsistency."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE FIX",
+  "label": "TRUST THE BODY",
+  "P": {},
+  "why": "baked",
+  "sent": "When their words and body language don't match, trust the body language."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT NEVER LIES",
+  "P": {},
+  "why": "baked",
+  "sent": "It never lies."
+ }
+]

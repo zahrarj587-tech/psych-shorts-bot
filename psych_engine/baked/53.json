@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "CHARMING AT FIRST",
+  "P": {},
+  "why": "baked",
+  "sent": "Narcissists are charming at first."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "LOOK CLOSELY",
+  "P": {},
+  "why": "baked",
+  "sent": "But look closely."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "NO EMPATHY, ALL EGO",
+  "P": {},
+  "why": "baked",
+  "sent": "They lack empathy, need constant admiration, and explode when criticized."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "PEOPLE AS TOOLS",
+  "P": {},
+  "why": "baked",
+  "sent": "They use people as tools for their own gain."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE FIX",
+  "label": "YOU CAN'T FIX THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop trying to fix them."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "REMOVE THEIR ACCESS",
+  "P": {},
+  "why": "baked",
+  "sent": "The only way to beat a narcissist is to remove their access to you."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "EVERY BUZZ, A HIT",
+  "P": {},
+  "why": "baked",
+  "sent": "Every time your phone buzzes, your brain releases a drop of dopamine."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "IT'S AN ADDICTION",
+  "P": {},
+  "why": "baked",
+  "sent": "It's an addiction."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "TURN OFF NOTIFICATIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Turn off all non-essential notifications."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "NO NEED FOR LIKES",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need to know when someone likes your post."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "PROTECT YOUR ATTENTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Protect your attention."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOUR TOP ASSET",
+  "P": {},
+  "why": "baked",
+  "sent": "It's your most valuable asset."
+ }
+]

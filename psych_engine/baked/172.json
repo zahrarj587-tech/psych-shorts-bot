@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "IT'S COSTLY TO BE POOR",
+  "P": {},
+  "why": "baked",
+  "sent": "It's expensive to be poor."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "CHEAP SHOES WEAR OUT",
+  "P": {},
+  "why": "baked",
+  "sent": "If you can't afford good shoes, you buy cheap ones that wear out quickly."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "INVEST IN QUALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "You have to invest in quality."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "LONG-TERM WEALTH",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a mindset shift from short-term saving to long-term wealth."
+ }
+]

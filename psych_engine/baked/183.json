@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "STOICISM",
+  "P": {},
+  "why": "baked",
+  "sent": "Stoicism is understanding that you can only control your mind, not the outside world."
+ },
+ {
+  "layout": "dial",
+  "kicker": "THE PROBLEM",
+  "label": "FOCUS ON YOUR REACTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus only on your reaction."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "HOW YOU REACT IS ALL",
+  "P": {},
+  "why": "baked",
+  "sent": "It's not what happens to you, it's how you react to it."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "loop",
+  "kicker": "THE HOOK",
+  "label": "ANXIOUS MEETS AVOIDANT",
+  "P": {},
+  "why": "baked",
+  "sent": "If you have an anxious attachment style, you often attract avoidant partners."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "THEY PULL AWAY",
+  "P": {},
+  "why": "baked",
+  "sent": "They pull away when you get close, triggering your fear of abandonment."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE IDEA",
+  "label": "YOU CHASE, THEY RUN",
+  "P": {},
+  "why": "baked",
+  "sent": "You chase them, and they pull further away."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "A TOXIC CYCLE",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a toxic cycle."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "BECOME SECURE YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "To break it, you must become secure within yourself."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP CHASING RUNNERS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop chasing people who are running from you."
+ }
+]

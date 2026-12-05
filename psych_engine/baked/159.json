@@ -1,0 +1,68 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "RICH PEOPLE READ",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Rich people read."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "POOR PEOPLE WATCH TV",
+  "P": {},
+  "why": "baked",
+  "sent": "Poor people watch TV."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "A HARSH GENERALIZATION",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a harsh generalization, but it's statistically true."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "READING WIDENS YOUR MIND",
+  "P": {},
+  "why": "baked",
+  "sent": "Reading expands your mind, gives you new perspectives, and keeps you ahead of the curve."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "NO NEED FOR 100 BOOKS",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need to read 100 books a year."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE IDEA",
+  "label": "JUST 10 PAGES A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Just read 10 pages a day."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE FIX",
+  "label": "THAT'S 12 BOOKS A YEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "That's 12 books a year."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT CHANGES YOUR LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "It will change your life."
+ }
+]

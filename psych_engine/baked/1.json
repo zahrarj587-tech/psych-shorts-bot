@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "SMART PEOPLE FALL FOR IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Smart people fall for this psychological trap every single day."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "THREAT MODE ON",
+  "P": {},
+  "why": "baked",
+  "sent": "When pressure spikes, your brain shifts from rational analysis to threat protection."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "THE FASTEST RELIEF",
+  "P": {},
+  "why": "baked",
+  "sent": "Instead of finding the best solution, it looks for the fastest relief."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE FIX",
+  "label": "PANIC CAUSES MISTAKES",
+  "P": {},
+  "why": "baked",
+  "sent": "That is why overthinking and panic often lead to the exact mistake you feared."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE TAKEAWAY",
+  "label": "PAUSE FOR TEN SECONDS",
+  "P": {},
+  "why": "baked",
+  "sent": "Pause for ten seconds, name the emotion, and break the loop."
+ }
+]

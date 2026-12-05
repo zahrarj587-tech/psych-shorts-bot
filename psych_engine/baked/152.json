@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "MOMENTUM OVER MOTIVATION",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need motivation to start; you need momentum."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE PROBLEM",
+  "label": "THE 2-MINUTE RULE",
+  "P": {},
+  "why": "baked",
+  "sent": "Use the 2-Minute Rule."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "UNDER TWO MINUTES, DO IT",
+  "P": {},
+  "why": "baked",
+  "sent": "If a task takes less than two minutes, do it immediately."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "JUST THE FIRST TWO",
+  "P": {},
+  "why": "baked",
+  "sent": "If it takes longer, just commit to doing the first two minutes."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STARTING IS HARDEST",
+  "P": {},
+  "why": "baked",
+  "sent": "Starting is the hardest part."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE FIX",
+  "label": "YOUR BRAIN FINISHES",
+  "P": {},
+  "why": "baked",
+  "sent": "Once you begin, your brain naturally wants to finish."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP OVERTHINKING",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop overthinking and just start."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "HOW ARE YOU? IT'S POLITE",
+  "P": {},
+  "why": "baked",
+  "sent": "The truth is, people only ask how you are doing to be polite."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "NO ONE WANTS YOUR PAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "They don't actually want to hear about your struggles."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE IDEA",
+  "label": "THEY HAVE OWN PROBLEMS",
+  "P": {},
+  "why": "baked",
+  "sent": "They have their own problems."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP SEEKING PITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop seeking pity."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "FIX YOUR LIFE QUIETLY",
+  "P": {},
+  "why": "baked",
+  "sent": "Instead of complaining, focus on fixing your life quietly."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "RESPECT FOLLOWS STRENGTH",
+  "P": {},
+  "why": "baked",
+  "sent": "The world respects strength, not victims."
+ }
+]

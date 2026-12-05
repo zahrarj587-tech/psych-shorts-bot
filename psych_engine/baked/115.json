@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "door",
+  "kicker": "THE HOOK",
+  "label": "THE COMFORT ZONE",
+  "P": {},
+  "why": "baked",
+  "sent": "The comfort zone is a beautiful place, but nothing ever grows there."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "FEAR OF CHANGE",
+  "P": {},
+  "why": "baked",
+  "sent": "We fear change because our brains are wired for survival."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THE UNKNOWN FEELS UNSAFE",
+  "P": {},
+  "why": "baked",
+  "sent": "The unknown feels dangerous."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "FREEDOM BEYOND FEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "But on the other side of fear is freedom."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "SMALL STEPS OUTSIDE",
+  "P": {},
+  "why": "baked",
+  "sent": "Take small steps outside your comfort zone every day."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "GROW YOUR CAPACITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Grow your capacity for discomfort."
+ }
+]

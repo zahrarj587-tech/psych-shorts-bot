@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "JUDGING THEIR CHARACTER",
+  "P": {},
+  "why": "baked",
+  "sent": "When we see someone making a mistake, we assume it's because of their character."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "BLAMING THE SITUATION",
+  "P": {},
+  "why": "baked",
+  "sent": "When we make a mistake, we blame the situation."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "THE ATTRIBUTION ERROR",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Fundamental Attribution Error."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "OTHERS VS YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "It's why we judge others but make excuses for ourselves."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "CUT THEM SOME SLACK",
+  "P": {},
+  "why": "baked",
+  "sent": "Cut people some slack."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEIR STORY IS UNSEEN",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't know their story."
+ }
+]

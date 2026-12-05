@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "network",
+  "kicker": "THE HOOK",
+  "label": "SENSITIVE SOULS ABSORB",
+  "P": {},
+  "why": "baked",
+  "sent": "Highly sensitive people absorb the emotions of everyone around them."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "DRAINED AFTER PEOPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is why you feel exhausted after socializing."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "A SPONGE FOR ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "You are a sponge for other people's energy."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "BUILD A SHIELD",
+  "P": {},
+  "why": "baked",
+  "sent": "You have to learn to build a shield."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE FIX",
+  "label": "POUR FROM A FULL CUP",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot pour from an empty cup."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PROTECT YOUR PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Protect your peace at all costs."
+ }
+]

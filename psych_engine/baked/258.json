@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "target",
+  "kicker": "THE HOOK",
+  "label": "FOCUS IS A SUPERPOWER",
+  "P": {},
+  "why": "baked",
+  "sent": "The ability to focus without distraction is a superpower."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "PHONE OFF, DIVE DEEP",
+  "P": {},
+  "why": "baked",
+  "sent": "Turn off your phone and dive deep."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "FOCUS IS THE NEW IQ",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus is the new IQ."
+ }
+]

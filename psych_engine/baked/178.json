@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "card",
+  "kicker": "THE HOOK",
+  "label": "YOU NEED A BUDGET",
+  "P": {},
+  "why": "baked",
+  "sent": "You need a budget."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "THE 50/30/20 SPLIT",
+  "P": {},
+  "why": "baked",
+  "sent": "Spend 50% on needs, 30% on wants, and save 20%."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "LIVING BEYOND YOUR MEANS",
+  "P": {},
+  "why": "baked",
+  "sent": "If you can't follow this, you are living beyond your means."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "CUT WANTS, INVEST MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "Cut your wants and increase your investments."
+ }
+]

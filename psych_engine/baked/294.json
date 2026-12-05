@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "THE HEDONIC TREADMILL",
+  "P": {},
+  "why": "baked",
+  "sent": "You always return to a baseline level of happiness, regardless of what happens to you."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "A NEW PHONE, THEN BORED",
+  "P": {},
+  "why": "baked",
+  "sent": "You buy a new phone, you're happy for a week, then you want a new one."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "WANT WHAT YOU HAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "The key to happiness is wanting what you have."
+ }
+]

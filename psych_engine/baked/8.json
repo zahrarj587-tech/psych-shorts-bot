@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "YOUR BRAIN PICKS SIDES",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain only shows you evidence that proves you right."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE PROBLEM",
+  "label": "CONFIRMATION BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "It's called confirmation bias, and it filters out anything that challenges your existing beliefs."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "SAME FACTS, TWO VIEWS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is why two people can see the same facts and walk away more certain of opposite opinions."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "SEEK THE OTHER VIEW",
+  "P": {},
+  "why": "baked",
+  "sent": "Actively search for the opposite view before you trust your own certainty."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "paths",
+  "kicker": "THE HOOK",
+  "label": "THE PARADOX OF CHOICE",
+  "P": {},
+  "why": "baked",
+  "sent": "Having too many choices leads to anxiety and paralysis."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "THE PARADOX OF CHOICE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Paradox of Choice."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE IDEA",
+  "label": "FEAR OF THE WRONG ONE",
+  "P": {},
+  "why": "baked",
+  "sent": "When faced with dozens of options, we fear making the wrong one."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "COMPARING WHAT YOU LEFT",
+  "P": {},
+  "why": "baked",
+  "sent": "Even after deciding, we compare it to the alternatives we left behind."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE FIX",
+  "label": "LIMIT YOUR OPTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Limit your options."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "DECIDE AND COMMIT",
+  "P": {},
+  "why": "baked",
+  "sent": "Make a decision and commit, or you'll stay stuck in analysis paralysis."
+ }
+]

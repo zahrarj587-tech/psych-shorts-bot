@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "GOSSIP COMES BACK",
+  "P": {},
+  "why": "baked",
+  "sent": "People who gossip to you will gossip about you."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "THEY'LL DO IT TO YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone feels comfortable telling you negative things about others, they will do the same to you behind your back."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "A FALSE BOND",
+  "P": {},
+  "why": "baked",
+  "sent": "They are trying to create a false bond of intimacy by teaming up against someone else."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DON'T JOIN IN",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't participate."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PROTECT YOUR REPUTATION",
+  "P": {},
+  "why": "baked",
+  "sent": "Protect your reputation by avoiding toxic circles."
+ }
+]

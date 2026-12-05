@@ -1,0 +1,28 @@
+[
+ {
+  "layout": "bars_down",
+  "kicker": "THE HOOK",
+  "label": "FAILURE IS PART OF IT",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Failure is part of success."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE PROBLEM",
+  "label": "EVERY FAILURE TEACHES",
+  "P": {},
+  "why": "baked",
+  "sent": "Every failure is a lesson."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE TAKEAWAY",
+  "label": "FAIL FAST, TRY AGAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Fail fast, learn fast, and try again."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "card",
+  "kicker": "THE HOOK",
+  "label": "THE FIRST HOUR",
+  "P": {},
+  "why": "baked",
+  "sent": "The first hour of your day sets the tone for the rest."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "REACTING TO OTHERS",
+  "P": {},
+  "why": "baked",
+  "sent": "If you wake up and immediately check your phone, you are starting your day reacting to other people's agendas."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE IDEA",
+  "label": "WAKE EARLY, NO PHONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Wake up early, avoid your phone, and spend time on yourself."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE FIX",
+  "label": "READ, MOVE, PLAN",
+  "P": {},
+  "why": "baked",
+  "sent": "Read, exercise, or plan your day."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "WIN THE MORNING",
+  "P": {},
+  "why": "baked",
+  "sent": "Win the morning, win the day."
+ }
+]

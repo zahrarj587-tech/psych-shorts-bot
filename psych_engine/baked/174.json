@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "OVERNIGHT SUCCESS? MYTH",
+  "P": {},
+  "why": "baked",
+  "sent": "Overnight success is a myth."
+ },
+ {
+  "layout": "timepass",
+  "kicker": "THE PROBLEM",
+  "label": "YEARS IN THE SHADOWS",
+  "P": {},
+  "why": "baked",
+  "sent": "The people who win big worked for years in the shadows."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "PLAY THE LONG GAME",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to be rich, play the long game."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "THERE ARE NO SHORTCUTS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop looking for shortcuts."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "THERE ARE NONE",
+  "P": {},
+  "why": "baked",
+  "sent": "There are none."
+ }
+]

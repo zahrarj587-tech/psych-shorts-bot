@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "GROUPTHINK",
+  "P": {},
+  "why": "baked",
+  "sent": "When people are in a group, they tend to conform to the majority opinion, even if it's wrong."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE PROBLEM",
+  "label": "GROUPTHINK",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Groupthink."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "HARMONY OVER THINKING",
+  "P": {},
+  "why": "baked",
+  "sent": "They value harmony over critical thinking."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE IDEA",
+  "label": "DISSENT GETS SILENCED",
+  "P": {},
+  "why": "baked",
+  "sent": "They silence dissenting voices."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "AGREEING TO KEEP PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "If you find yourself agreeing just to avoid conflict, you are a victim of groupthink."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "STAND OUT",
+  "P": {},
+  "why": "baked",
+  "sent": "Stand out."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "QUESTION THE CROWD",
+  "P": {},
+  "why": "baked",
+  "sent": "Question the crowd."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "WHY PEOPLE CHEAT",
+  "P": {},
+  "why": "baked",
+  "sent": "People don't cheat because they are unhappy; they cheat because they are bored or seeking validation."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "EGO AND THRILL",
+  "P": {},
+  "why": "baked",
+  "sent": "It's about ego and thrill, not a lack of love."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "COPING WITH INSECURITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Cheating is a choice, a coping mechanism for their own insecurities."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "DON'T BLAME YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't blame yourself for their weakness."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT'S THEIR PROBLEM",
+  "P": {},
+  "why": "baked",
+  "sent": "If they cheat, it's their problem, not yours."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "MULTITASKING IS A LIE",
+  "P": {},
+  "why": "baked",
+  "sent": "Multitasking is a lie."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "SWITCHING BURNS ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain just switches rapidly between tasks, losing energy each time."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "LOWER IQ, MORE MISTAKES",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "It lowers your IQ and increases mistakes."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "ONE THING AT A TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "Do one thing at a time."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE TAKEAWAY",
+  "label": "DEEP WORK WINS",
+  "P": {},
+  "why": "baked",
+  "sent": "Deep work beats busy work every single time."
+ }
+]

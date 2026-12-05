@@ -1,0 +1,76 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "ANXIETY IS MODERN",
+  "P": {},
+  "why": "baked",
+  "sent": "Anxiety is a modern disease."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "CONCRETE BOXES, SCREENS",
+  "P": {},
+  "why": "baked",
+  "sent": "We are stuck in concrete boxes staring at screens."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE IDEA",
+  "label": "NATURE IS THE ANTIDOTE",
+  "P": {},
+  "why": "baked",
+  "sent": "Nature is the antidote."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "20 MINUTES LOWERS STRESS",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Just 20 minutes in a natural environment lowers cortisol levels and reduces stress."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE IDEA",
+  "label": "FOREST BATHING",
+  "P": {},
+  "why": "baked",
+  "sent": "It's called forest bathing."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "WALK IN THE PARK",
+  "P": {},
+  "why": "baked",
+  "sent": "Go for a walk in the park."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE IDEA",
+  "label": "TOUCH THE GRASS",
+  "P": {},
+  "why": "baked",
+  "sent": "Touch the grass."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "LOOK AT THE TREES",
+  "P": {},
+  "why": "baked",
+  "sent": "Look at the trees."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE TAKEAWAY",
+  "label": "MADE FOR NATURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain evolved in nature, not in traffic."
+ }
+]

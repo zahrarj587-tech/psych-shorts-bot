@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "SOME THINGS BREAK",
+  "P": {},
+  "why": "baked",
+  "sent": "Some things break under stress."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "SOME THINGS SURVIVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Some things survive stress."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "SOME GROW STRONGER",
+  "P": {},
+  "why": "baked",
+  "sent": "But some things get stronger under stress."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "BE ANTI-FRAGILE",
+  "P": {},
+  "why": "baked",
+  "sent": "Be anti-fragile."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET CHAOS STRENGTHEN YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Let the chaos of life make you stronger, not weaker."
+ }
+]

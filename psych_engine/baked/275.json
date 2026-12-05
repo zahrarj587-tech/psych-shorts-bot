@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "ALONE IS PHYSICAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Being alone is physical."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "LONELY IS EMOTIONAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Being lonely is emotional."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE IDEA",
+  "label": "LONELY IN A CROWD",
+  "P": {},
+  "why": "baked",
+  "sent": "You can be in a crowded room and feel completely lonely."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "SOLITUDE VS LONELINESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Solitude is a choice; loneliness is a curse."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "ENJOY YOUR OWN COMPANY",
+  "P": {},
+  "why": "baked",
+  "sent": "Learn to enjoy your own company first."
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "layout": "loop",
+  "kicker": "THE HOOK",
+  "label": "THE RAT RACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Working 40 hours a week for 40 years to buy things you don't need is a trap."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "ESCAPE THE SYSTEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Escape the system."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "BUILD PASSIVE INCOME",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Build passive income."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "timepass",
+  "kicker": "THE HOOK",
+  "label": "IN 100 YEARS, FORGOTTEN",
+  "P": {},
+  "why": "baked",
+  "sent": "In 100 years, no one will remember your name."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE PROBLEM",
+  "label": "NONE OF IT MATTERS",
+  "P": {},
+  "why": "baked",
+  "sent": "All the embarrassing things you did, the people you tried to impress\u2014none of it will matter."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE IDEA",
+  "label": "WHY FEAR JUDGMENT?",
+  "P": {},
+  "why": "baked",
+  "sent": "So why are you living in fear of judgment?"
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "TAKE THE RISK",
+  "P": {},
+  "why": "baked",
+  "sent": "Take the risk, be yourself, and do what makes you happy."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU'RE DEAD A LONG TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "You're dead for a long time."
+ }
+]

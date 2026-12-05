@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "HIGH EXPECTATIONS HELP",
+  "P": {},
+  "why": "baked",
+  "sent": "Higher expectations lead to better performance."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "THE PYGMALION EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Pygmalion Effect."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "TEACHERS BELIEVE",
+  "P": {},
+  "why": "baked",
+  "sent": "When teachers believe a student is gifted, they unconsciously invest more effort in them, leading the student to excel."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEY RISE TO MEET YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Treat people as the best version of themselves, and they will rise to meet your expectations."
+ }
+]

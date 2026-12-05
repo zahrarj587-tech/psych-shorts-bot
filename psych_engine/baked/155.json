@@ -1,0 +1,66 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "NOT RICH IN A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't get rich in one day."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "NOT FIT IN A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't get fit in one day."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "SMALL ACTIONS, REPEATED",
+  "P": {},
+  "why": "baked",
+  "sent": "Success is the result of small, consistent actions repeated over time."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "THE COMPOUND EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Compound Effect."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "1% BETTER EVERY DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "If you improve by just 1% every day, you will be 37 times better in a year."
+ },
+ {
+  "layout": "dial",
+  "kicker": "THE IDEA",
+  "label": "WE WANT IT NOW",
+  "P": {},
+  "why": "baked",
+  "sent": "The problem is we want results instantly."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "BE PATIENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Be patient."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "TRUST THE PROCESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Trust the process."
+ }
+]

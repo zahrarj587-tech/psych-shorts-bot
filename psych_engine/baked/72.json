@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "THE QUIET NARCISSIST",
+  "P": {},
+  "why": "baked",
+  "sent": "Covert narcissists don't brag."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THE VICTIM ACT",
+  "P": {},
+  "why": "baked",
+  "sent": "Instead, they play the victim."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "GUILT AND PITY",
+  "P": {},
+  "why": "baked",
+  "sent": "They use guilt and pity to manipulate you."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "ALWAYS WORSE OFF",
+  "P": {},
+  "why": "baked",
+  "sent": "They are always the ones who have it worse."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "THEY DRAIN YOUR ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "They drain your energy by complaining constantly and acting helpless."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE FIX",
+  "label": "A CYCLE OF PITY",
+  "P": {},
+  "why": "baked",
+  "sent": "If you feel exhausted and trapped in a cycle of pity, you are dealing with a covert narcissist."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "SET BOUNDARIES OR LEAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Set boundaries or leave."
+ }
+]

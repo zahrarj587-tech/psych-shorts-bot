@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "THE SHADOW SELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Jung said the shadow is the dark side of your personality."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "REPRESSED FEARS, DESIRES",
+  "P": {},
+  "why": "baked",
+  "sent": "It holds your repressed fears and desires."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "IGNORED, IT SABOTAGES",
+  "P": {},
+  "why": "baked",
+  "sent": "If you ignore it, it will sabotage your life."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "FACE YOUR SHADOW",
+  "P": {},
+  "why": "baked",
+  "sent": "You must face your shadow to become whole."
+ }
+]

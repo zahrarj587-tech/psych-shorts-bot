@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "stopwatch",
+  "kicker": "THE HOOK",
+  "label": "MORE THAN WEIGHT LOSS",
+  "P": {},
+  "why": "baked",
+  "sent": "Intermittent fasting is not just for weight loss."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE PROBLEM",
+  "label": "AUTOPHAGY CLEANS CELLS",
+  "P": {},
+  "why": "baked",
+  "sent": "When you fast, your body triggers a process called autophagy, where it cleans out damaged cells."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "BDNF GROWS NEURONS",
+  "P": {},
+  "why": "baked",
+  "sent": "It also increases BDNF, which helps your brain grow new neurons."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE FIX",
+  "label": "A SHARPER MIND",
+  "P": {},
+  "why": "baked",
+  "sent": "Fasting gives your digestive system a break and sharpens your mind."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE TAKEAWAY",
+  "label": "SKIP BREAKFAST, TRY IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Try skipping breakfast for a week and feel the difference."
+ }
+]

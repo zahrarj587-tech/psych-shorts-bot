@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "A BAD MOVIE, YOU STAY",
+  "P": {},
+  "why": "baked",
+  "sent": "You paid for a movie, it's terrible, but you stay to get your money's worth."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "THE SUNK COST FALLACY",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Sunk Cost Fallacy."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "YOUR PEACE IS WORTH MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "Your time and peace of mind are more valuable than the money already spent."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET GO, SAVE WHAT'S LEFT",
+  "P": {},
+  "why": "baked",
+  "sent": "Let go of what you've lost and focus on what you can still save."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "EMPATHY CUTS BOTH WAYS",
+  "P": {},
+  "why": "baked",
+  "sent": "Empathy is a superpower, but it can also be a weakness if used against you."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "MANIPULATORS USE IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Manipulators exploit your empathy."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THE VICTIM ACT",
+  "P": {},
+  "why": "baked",
+  "sent": "They play the victim to make you lower your guard."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "DON'T ABSORB EVERYONE",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't have to absorb everyone's pain."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "UNDERSTAND, DON'T CARRY",
+  "P": {},
+  "why": "baked",
+  "sent": "You can understand someone's feelings without being responsible for them."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "STRICT BOUNDARIES",
+  "P": {},
+  "why": "baked",
+  "sent": "Stay compassionate, but set strict boundaries with energy vampires."
+ }
+]

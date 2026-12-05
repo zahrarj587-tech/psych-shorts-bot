@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "KEEP YOUR PLANS QUIET",
+  "P": {},
+  "why": "baked",
+  "sent": "If you tell people your plans, they will try to talk you out of them."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THEY PROJECT THEIR FEARS",
+  "P": {},
+  "why": "baked",
+  "sent": "Friends and family often project their own fears and insecurities onto you."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "THEIR COMFORT ZONE",
+  "P": {},
+  "why": "baked",
+  "sent": "They want you to stay in their comfort zone."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE FIX",
+  "label": "LET RESULTS SPEAK",
+  "P": {},
+  "why": "baked",
+  "sent": "The most successful people work in silence and let their results speak for them."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE TAKEAWAY",
+  "label": "KEEP DREAMS PRIVATE",
+  "P": {},
+  "why": "baked",
+  "sent": "Keep your dreams private until they are unignorable."
+ }
+]

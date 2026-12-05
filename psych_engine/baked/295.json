@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "FEAR RUNS DEEP",
+  "P": {},
+  "why": "baked",
+  "sent": "Most of our anxiety comes from a deep-seated fear of death."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "HIDING FROM MORTALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "We build our lives and our egos to hide from our mortality."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "FACE YOUR MORTALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Acknowledge your mortality."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "LIVE WITH MEANING",
+  "P": {},
+  "why": "baked",
+  "sent": "Use it to motivate you to live a meaningful life."
+ }
+]

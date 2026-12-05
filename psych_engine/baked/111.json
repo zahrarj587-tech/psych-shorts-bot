@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "LONELINESS KILLS",
+  "P": {},
+  "why": "baked",
+  "sent": "Loneliness is more deadly than smoking."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "HEART RISK, DEPRESSION",
+  "P": {},
+  "why": "baked",
+  "sent": "It increases your risk of heart disease, stroke, and depression."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "CONNECTED YET LONELY",
+  "P": {},
+  "why": "baked",
+  "sent": "We are social creatures, but we are more connected than ever and lonelier than ever."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "SOCIAL MEDIA IS FAKE",
+  "P": {},
+  "why": "baked",
+  "sent": "Social media is a fake connection."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "REAL TOUCH, REAL TALK",
+  "P": {},
+  "why": "baked",
+  "sent": "You need real human touch and real conversations."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "GET OFF YOUR PHONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Get off your phone and meet people."
+ }
+]

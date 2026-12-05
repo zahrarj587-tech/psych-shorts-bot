@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "THE PROXIMITY PRINCIPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone steps into your personal space (less than 1.5 feet), they are either trying to intimidate you or they are deeply attracted to you."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "TESTING BOUNDARIES",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a way to test your boundaries."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "STEPPING BACK",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you step back, you show submission."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "HOLD YOUR GROUND",
+  "P": {},
+  "why": "baked",
+  "sent": "If you hold your ground, you show confidence."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE SIGN",
+  "label": "A SIGN OF INTEREST",
+  "P": {},
+  "why": "baked",
+  "sent": "If they are in your space and smiling, it's a massive sign of interest."
+ }
+]

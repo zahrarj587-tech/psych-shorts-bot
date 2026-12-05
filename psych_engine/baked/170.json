@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "WILLPOWER IS LIMITED",
+  "P": {},
+  "why": "baked",
+  "sent": "Willpower is a limited resource."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "DON'T RELY ON IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't rely on it to save money."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "AUTOMATE IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Automate it."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "AUTO-TRANSFER ON PAYDAY",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Set up an automatic transfer to a savings account the day you get paid."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE FIX",
+  "label": "PAY YOURSELF FIRST",
+  "P": {},
+  "why": "baked",
+  "sent": "Pay yourself first."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE TAKEAWAY",
+  "label": "OUT OF SIGHT, SAVED",
+  "P": {},
+  "why": "baked",
+  "sent": "If you don't see the money, you won't spend it."
+ }
+]

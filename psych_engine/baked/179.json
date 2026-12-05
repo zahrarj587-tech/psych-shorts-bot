@@ -1,0 +1,38 @@
+[
+ {
+  "layout": "bars_down",
+  "kicker": "THE HOOK",
+  "label": "SAVINGS LOSE VALUE",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If your money is sitting in a savings account, you are losing money."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "INFLATION EATS CASH",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Inflation eats the value of your cash every year."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "BUY ASSETS THAT BEAT IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Invest in assets that outpace inflation."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PROTECT YOUR FUTURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't let inflation steal your future."
+ }
+]

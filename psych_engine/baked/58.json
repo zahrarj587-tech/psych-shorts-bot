@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "NOT A REHAB CENTER",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not a rehabilitation center for broken people."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "NOT YOUR JOB TO FIX",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone is toxic, damaged, or unavailable, it's not your job to fix them."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "THEY WILL BREAK YOU",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "People who refuse to heal themselves will end up breaking you."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "PITY ISN'T LOVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop confusing pity with love."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "CHOOSE SOMEONE WHOLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Choose someone who is already whole."
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "10% OF YOUR POTENTIAL",
+  "P": {},
+  "why": "baked",
+  "sent": "You are only using 10% of your true potential."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "FEAR AND DOUBT DECIDE",
+  "P": {},
+  "why": "baked",
+  "sent": "You let fear, doubt, and the opinions of others dictate your life."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "SETTLING FOR AVERAGE",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "You settle for average when you could be exceptional."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "YOUR OWN MIND",
+  "P": {},
+  "why": "baked",
+  "sent": "The only thing standing between you and your dream life is your own mind."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE FIX",
+  "label": "BREAK THE CHAINS",
+  "P": {},
+  "why": "baked",
+  "sent": "Break the chains of your comfort zone."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE WORLD IS WAITING",
+  "P": {},
+  "why": "baked",
+  "sent": "The world is waiting for your greatness."
+ }
+]

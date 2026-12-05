@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "FEAR OF BOREDOM",
+  "P": {},
+  "why": "baked",
+  "sent": "We are terrified of boredom."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "NOISE FILLS EVERY SECOND",
+  "P": {},
+  "why": "baked",
+  "sent": "We fill every second with noise because when it's quiet, we are forced to face the meaninglessness of life."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "SIT IN THE VOID",
+  "P": {},
+  "why": "baked",
+  "sent": "Learn to sit in the void."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "CREATIVITY AND PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "That's where true creativity and peace are found."
+ }
+]

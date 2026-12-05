@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "BREAKUPS ARE WITHDRAWAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Breakups hurt because you are going through withdrawal."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "LOVE ACTS LIKE A DRUG",
+  "P": {},
+  "why": "baked",
+  "sent": "Love activates the same brain regions as drugs."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "YOU'RE ADDICTED",
+  "P": {},
+  "why": "baked",
+  "sent": "You are addicted to them."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "TREAT IT AS ADDICTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Treat it like an addiction."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "GO COLD TURKEY",
+  "P": {},
+  "why": "baked",
+  "sent": "Go cold turkey."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE FIX",
+  "label": "NO CONTACT",
+  "P": {},
+  "why": "baked",
+  "sent": "No contact."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE ONLY WAY TO HEAL",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the only way to heal."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "THE FIRST NUMBER WINS",
+  "P": {},
+  "why": "baked",
+  "sent": "The first piece of information you see heavily influences your decision."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "THE ANCHORING BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Anchoring Bias."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "A $100 SHIRT LOOKS CHEAP",
+  "P": {},
+  "why": "baked",
+  "sent": "A shirt priced at $100 seems cheap when placed next to a $500 shirt."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "COMPANIES USE IT ON YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Companies use this against you."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "JUDGE THE TRUE VALUE",
+  "P": {},
+  "why": "baked",
+  "sent": "Always evaluate the true value of something, not the numbers surrounding it."
+ }
+]

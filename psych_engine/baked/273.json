@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "THE DARK TRIAD",
+  "P": {},
+  "why": "baked",
+  "sent": "The Dark Triad (Narcissism, Machiavellianism, Psychopathy) is often found in highly successful leaders."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "RUTHLESS AND CHARMING",
+  "P": {},
+  "why": "baked",
+  "sent": "They are ruthless, charming, and lack empathy."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "LEARN TO BE ASSERTIVE",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need to be a psychopath, but you must learn to be assertive."
+ }
+]

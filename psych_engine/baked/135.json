@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "THE ONE WHO CARES LESS",
+  "P": {},
+  "why": "baked",
+  "sent": "In any negotiation, the person who cares less holds all the power."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "BE READY TO WALK",
+  "P": {},
+  "why": "baked",
+  "sent": "You must be willing to walk away."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "DON'T SHOW YOUR HAND",
+  "P": {},
+  "why": "baked",
+  "sent": "If you show how much you want the deal, the other party will exploit you."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "REJECT THE FIRST OFFER",
+  "P": {},
+  "why": "baked",
+  "sent": "Never accept the first offer."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "STAY CALM, ASK MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "Stay calm, control your emotions, and demand more than you expect."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "DEMAND MORE",
+  "P": {},
+  "why": "baked",
+  "sent": "The world gives to those who demand."
+ }
+]

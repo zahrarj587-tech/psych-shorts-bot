@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "YOU REMEMBER THE GOOD",
+  "P": {},
+  "why": "baked",
+  "sent": "You keep going back because you remember the good times."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THEY SHOWED YOU WHO",
+  "P": {},
+  "why": "baked",
+  "sent": "But the truth is, they showed you who they were."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "THEY JUST LIE BETTER",
+  "P": {},
+  "why": "baked",
+  "sent": "They don't change, they just get better at lying."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE FIX",
+  "label": "YOUR BEST YEARS, WASTED",
+  "P": {},
+  "why": "baked",
+  "sent": "You are wasting your best years on someone who doesn't value you."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET GO, SAVE YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Let go and save yourself."
+ }
+]

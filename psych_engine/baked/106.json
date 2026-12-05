@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "CONFIRMATION BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "We seek out information that confirms what we already believe."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "CONFIRMATION BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Confirmation Bias."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE IDEA",
+  "label": "YOU READ ONLY YOUR SIDE",
+  "P": {},
+  "why": "baked",
+  "sent": "It's why we only read articles from people we agree with and ignore opposing views."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE FIX",
+  "label": "SEEK PROOF YOU'RE WRONG",
+  "P": {},
+  "why": "baked",
+  "sent": "To think critically, actively look for information that proves you wrong."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "THAT'S HOW YOU GROW",
+  "P": {},
+  "why": "baked",
+  "sent": "That's how you grow."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "door",
+  "kicker": "THE HOOK",
+  "label": "THE COMFORT ZONE",
+  "P": {},
+  "why": "baked",
+  "sent": "The comfort zone is a beautiful place, but nothing ever grows there."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "CHALLENGE MAKES YOU GROW",
+  "P": {},
+  "why": "baked",
+  "sent": "You only grow when you are challenged."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "PAIN NOW, STRENGTH LATER",
+  "P": {},
+  "why": "baked",
+  "sent": "The pain you feel today is the strength you will feel tomorrow."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "EMBRACE THE STRUGGLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Embrace the struggle."
+ }
+]

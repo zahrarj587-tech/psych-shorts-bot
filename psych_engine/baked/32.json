@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "network",
+  "kicker": "THE HOOK",
+  "label": "FRIENDS CAN ENVY YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "It hurts, but your closest friends might be your biggest haters."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "OUTGROWN, LEFT BEHIND",
+  "P": {},
+  "why": "baked",
+  "sent": "When you outgrow them, they feel left behind."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "FAKE HAPPINESS FOR YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "They might pretend to be happy for you, but secretly they wish it was them."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE FIX",
+  "label": "KEEP YOUR GOALS PRIVATE",
+  "P": {},
+  "why": "baked",
+  "sent": "Keep your goals private."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET SUCCESS SPEAK",
+  "P": {},
+  "why": "baked",
+  "sent": "Let your success speak for itself."
+ }
+]

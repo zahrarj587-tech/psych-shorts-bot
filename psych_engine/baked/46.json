@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "THE DARVO TACTIC",
+  "P": {},
+  "why": "baked",
+  "sent": "When you confront a manipulator, they use DARVO: Deny, Attack, and Reverse Victim and Offender."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "DENY, ATTACK, REVERSE",
+  "P": {},
+  "why": "baked",
+  "sent": "They deny the behavior, attack you for bringing it up, and suddenly they are the victim."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP ARGUING",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop arguing."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "SPOT IT, WALK AWAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Recognize the tactic and walk away."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU CAN'T BEAT A VICTIM",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot win against someone playing the victim."
+ }
+]

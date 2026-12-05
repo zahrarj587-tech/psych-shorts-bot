@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "YOU ARE NOT PERFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not perfect."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "LOVE IS NOT PERFECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Self-love is not thinking you are perfect."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "ACCEPT YOURSELF AS IS",
+  "P": {},
+  "why": "baked",
+  "sent": "It's accepting yourself exactly as you are."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "FORGIVE YOUR PAST",
+  "P": {},
+  "why": "baked",
+  "sent": "Forgive yourself for your past."
+ }
+]

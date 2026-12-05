@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "POWER IS AN ILLUSION",
+  "P": {},
+  "why": "baked",
+  "sent": "Power is an illusion."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "GIVEN BY THOSE YOU LEAD",
+  "P": {},
+  "why": "baked",
+  "sent": "It is given to you by the people you lead."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "ABUSE IT, LOSE IT",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you abuse it, you will lose it."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "RESPECT OVER FEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "True leaders don't rule by fear; they rule by respect and inspiration."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE IDEA",
+  "label": "THEY EMPOWER OTHERS",
+  "P": {},
+  "why": "baked",
+  "sent": "They empower others."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE FIX",
+  "label": "ARROGANCE HIDES DOUBT",
+  "P": {},
+  "why": "baked",
+  "sent": "The people who act arrogant are usually the most insecure."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "TRUE POWER IS CALM",
+  "P": {},
+  "why": "baked",
+  "sent": "True power is calm, silent, and secure in itself."
+ }
+]

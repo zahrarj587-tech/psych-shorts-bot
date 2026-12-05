@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "POVERTY IS A MINDSET",
+  "P": {},
+  "why": "baked",
+  "sent": "Poverty is not just a lack of money; it's a mindset."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE PROBLEM",
+  "label": "SHORT-TERM SURVIVAL",
+  "P": {},
+  "why": "baked",
+  "sent": "People in a scarcity mindset focus only on short-term survival."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "TOO BUSY SURVIVING",
+  "P": {},
+  "why": "baked",
+  "sent": "They can't plan for the future because they are too busy surviving today."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "FROM LACK TO VALUE",
+  "P": {},
+  "why": "baked",
+  "sent": "To break the cycle, shift your focus from what you lack to how you can create value."
+ }
+]

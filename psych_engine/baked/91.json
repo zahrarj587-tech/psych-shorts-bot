@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "versus",
+  "kicker": "THE HOOK",
+  "label": "THE NICE GUY SYNDROME",
+  "P": {},
+  "why": "baked",
+  "sent": "Women don't want 'nice'; they want 'good'."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "HIDDEN EXPECTATIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "A 'nice guy' acts nice with hidden expectations."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "ENTITLED TO LOVE",
+  "P": {},
+  "why": "baked",
+  "sent": "He feels entitled to a relationship."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "SETS BOUNDARIES",
+  "P": {},
+  "why": "baked",
+  "sent": "A 'good guy' sets boundaries and respects himself."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE TRUTH",
+  "label": "LOVE ISN'T BOUGHT",
+  "P": {
+   "drop": false
+  },
+  "why": "baked",
+  "sent": "You cannot buy love with favors."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "RESPECT IS EARNED",
+  "P": {},
+  "why": "baked",
+  "sent": "Respect is earned through confidence and assertiveness, not by being a doormat."
+ }
+]

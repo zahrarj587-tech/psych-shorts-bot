@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "THE SILENT TREATMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Silent treatment is not a reaction; it is a form of emotional abuse called Stonewalling."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE PROBLEM",
+  "label": "MADE TO FEEL ISOLATED",
+  "P": {},
+  "why": "baked",
+  "sent": "It's designed to make you feel isolated and desperate."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "PUNISHMENT WITHOUT MARKS",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a way to punish you without leaving marks."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "A HEALTHY PARTNER TALKS",
+  "P": {},
+  "why": "baked",
+  "sent": "A healthy partner communicates, even when angry."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "SILENCE AS A WEAPON",
+  "P": {},
+  "why": "baked",
+  "sent": "If they use silence as a weapon, they are toxic."
+ }
+]

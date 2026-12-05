@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "SAFE IS RISKY",
+  "P": {},
+  "why": "baked",
+  "sent": "Playing it safe is the riskiest thing you can do."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "NO RISK IS THE RISK",
+  "P": {},
+  "why": "baked",
+  "sent": "The biggest risk is not taking any risk."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "BET ON YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Bet on yourself."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE FIX",
+  "label": "YOU ARE YOUR ASSET",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "You are your most valuable asset."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "SKILLS BRING MONEY",
+  "P": {},
+  "why": "baked",
+  "sent": "Invest in your skills, and the money will follow."
+ }
+]

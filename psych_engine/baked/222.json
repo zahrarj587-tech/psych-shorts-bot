@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "MOTIVATION IS A FEELING",
+  "P": {},
+  "why": "baked",
+  "sent": "Motivation is a feeling."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE PROBLEM",
+  "label": "DISCIPLINE IS A SYSTEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Discipline is a system."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE IDEA",
+  "label": "YOU WON'T ALWAYS FEEL IT",
+  "P": {},
+  "why": "baked",
+  "sent": "You won't always feel motivated."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE IDEA",
+  "label": "WHY YOU NEED ROUTINE",
+  "P": {},
+  "why": "baked",
+  "sent": "That's why you need a routine."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "DO IT EITHER WAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Do it when you feel like it, and do it when you don't."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "THAT BUILDS SUCCESS",
+  "P": {},
+  "why": "baked",
+  "sent": "That's how you build success."
+ }
+]

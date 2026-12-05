@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "STOP BLAMING OTHERS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop blaming the economy, your boss, or your parents."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "IT'S YOUR RESPONSIBILITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Everything in your life is your fault."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT GIVES YOU POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "It hurts, but it gives you the power to change."
+ }
+]

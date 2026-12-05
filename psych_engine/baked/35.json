@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "POVERTY BUYS MISERY",
+  "P": {},
+  "why": "baked",
+  "sent": "They say money doesn't buy happiness, but poverty buys nothing but misery."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "MONEY SHAPES STRESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Most of your relationship problems and stress come down to a lack of money."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "DON'T GLAMORIZE PAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop romanticizing struggle."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "FIX YOUR FINANCES FIRST",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Getting your finances right is the most important step to a peaceful life."
+ }
+]

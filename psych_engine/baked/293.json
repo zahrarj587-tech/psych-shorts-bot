@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "DO SOMETHING NICE",
+  "P": {},
+  "why": "baked",
+  "sent": "When you do something nice for someone, they feel a psychological need to repay you."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE PROBLEM",
+  "label": "GIVE FIRST",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Give first."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "VALUE WITH NO STRINGS",
+  "P": {},
+  "why": "baked",
+  "sent": "Provide value without expectation."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "HOW LOYALTY IS BUILT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is how you build networks and make people loyal to you."
+ }
+]

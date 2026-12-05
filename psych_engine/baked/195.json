@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "IT SAYS DO NOTHING",
+  "P": {},
+  "why": "baked",
+  "sent": "Depression makes you want to do nothing."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "DOING NOTHING WORSENS IT",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "But doing nothing makes it worse."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "START WITH ONE TINY TASK",
+  "P": {},
+  "why": "baked",
+  "sent": "Start with the tiniest task."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "ACTION BRINGS MOTIVATION",
+  "P": {},
+  "why": "baked",
+  "sent": "The motivation comes after the action, not before."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "LOW VOICES COMMAND",
+  "P": {},
+  "why": "baked",
+  "sent": "People with lower pitched voices are perceived as more authoritative, trustworthy, and attractive."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "LOW PITCH, HIGH TRUST",
+  "P": {},
+  "why": "baked",
+  "sent": "This is because lower voices are associated with higher levels of testosterone."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "SPEAK FROM THE CHEST",
+  "P": {},
+  "why": "baked",
+  "sent": "You can train yourself to speak from your chest rather than your throat to deepen your voice."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "SLOW DOWN, BREATHE",
+  "P": {},
+  "why": "baked",
+  "sent": "Slow down your speech, breathe deeply, and let your voice command the room."
+ }
+]

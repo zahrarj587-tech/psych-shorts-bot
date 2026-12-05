@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "YOUR BRAIN NEEDS BREAKS",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain can't focus for hours."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE PROBLEM",
+  "label": "YOUR BRAIN NEEDS BREAKS",
+  "P": {},
+  "why": "baked",
+  "sent": "It needs breaks."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "25 ON, 5 OFF",
+  "P": {},
+  "why": "baked",
+  "sent": "Use the Pomodoro Technique: work for 25 minutes, then take a 5-minute break."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "BREAKS PREVENT BURNOUT",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain works with urgency, and the breaks prevent burnout."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "SPRINTS, NOT MARATHONS",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to get more done in less time, work in intense sprints, not marathons."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE FIX",
+  "label": "YOUR TIME IS PRECIOUS",
+  "P": {},
+  "why": "baked",
+  "sent": "Your time is precious."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "USE IT WISELY",
+  "P": {},
+  "why": "baked",
+  "sent": "Use it wisely."
+ }
+]

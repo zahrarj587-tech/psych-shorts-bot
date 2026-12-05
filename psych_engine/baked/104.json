@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "versus",
+  "kicker": "THE HOOK",
+  "label": "THE JUST-WORLD FALLACY",
+  "P": {},
+  "why": "baked",
+  "sent": "We want to believe the world is fair."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE PROBLEM",
+  "label": "GOOD GETS REWARDED",
+  "P": {},
+  "why": "baked",
+  "sent": "Good things happen to good people, and bad things happen to bad people."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "THE JUST-WORLD FALLACY",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Just-World Fallacy."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "LIFE ISN'T LIKE THAT",
+  "P": {},
+  "why": "baked",
+  "sent": "But the world doesn't work like that."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "BAD LUCK HITS THE GOOD",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Bad things happen to good people all the time."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "STOP BLAMING VICTIMS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop blaming victims."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "CONTROL WHAT YOU CAN",
+  "P": {},
+  "why": "baked",
+  "sent": "Acknowledge the chaos and focus on what you can control."
+ }
+]

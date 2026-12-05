@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "NO CONTROL BELIEF",
+  "P": {},
+  "why": "baked",
+  "sent": "Learned helplessness occurs when you believe you have no control over your life."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "YOU GIVE UP TRYING",
+  "P": {},
+  "why": "baked",
+  "sent": "You give up trying."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "YOU'RE NOT HELPLESS",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not helpless."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "YOU HAVE MORE POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "You have more power than you think."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "ONE SMALL ACTION TODAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Take one small action today."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE CAGE IS OPEN",
+  "P": {},
+  "why": "baked",
+  "sent": "Prove the cage is open."
+ }
+]

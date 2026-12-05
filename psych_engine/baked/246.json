@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "FORGIVENESS IS FOR YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Forgiveness is for you."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE PROBLEM",
+  "label": "A GRUDGE IS POISON",
+  "P": {},
+  "why": "baked",
+  "sent": "Holding a grudge is like drinking poison and waiting for the other person to die."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "FORGIVE FOR YOUR PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Forgive them because you deserve peace."
+ }
+]

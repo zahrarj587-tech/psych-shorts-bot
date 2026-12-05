@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "hourglass",
+  "kicker": "THE HOOK",
+  "label": "YOU DON'T HAVE TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "You think you have a lot of time, but you don't."
+ },
+ {
+  "layout": "timepass",
+  "kicker": "THE PROBLEM",
+  "label": "LIFE IS FLEETING",
+  "P": {},
+  "why": "baked",
+  "sent": "Life is a series of fleeting moments."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "DREAMS FOR COMFORT",
+  "P": {},
+  "why": "baked",
+  "sent": "You are sacrificing your dreams for temporary comfort."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE FIX",
+  "label": "YOU WON'T LIVE FOREVER",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not going to live forever."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE TAKEAWAY",
+  "label": "START RIGHT NOW",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop waiting for the perfect moment and start right now."
+ }
+]

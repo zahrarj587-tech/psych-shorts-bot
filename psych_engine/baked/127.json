@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "THE OPEN PALM",
+  "P": {},
+  "why": "baked",
+  "sent": "Showing the palms of your hands is a universal sign of honesty and peace."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "NO WEAPONS, NO AGENDA",
+  "P": {},
+  "why": "baked",
+  "sent": "It shows you have no weapons and no hidden agenda."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "KEEP HANDS VISIBLE",
+  "P": {},
+  "why": "baked",
+  "sent": "When you speak, keep your hands visible and your palms open."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE FIX",
+  "label": "HIDDEN HANDS BREED DOUBT",
+  "P": {},
+  "why": "baked",
+  "sent": "If you hide your hands behind your back or in your pockets, people subconsciously feel distrust."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE TAKEAWAY",
+  "label": "OPEN HANDS, OPEN TALK",
+  "P": {},
+  "why": "baked",
+  "sent": "Open hands invite open conversation."
+ }
+]

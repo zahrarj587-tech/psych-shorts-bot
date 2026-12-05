@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "WHY DO YOU STAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Why do you stay with someone who doesn't value you?"
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "THE SUNK COST FALLACY",
+  "P": {},
+  "why": "baked",
+  "sent": "Because of the sunk cost fallacy."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "THE YEARS YOU INVESTED",
+  "P": {},
+  "why": "baked",
+  "sent": "You think about all the years you invested, the sacrifices you made, and you don't want to lose that time."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "SPENT TIME IS GONE",
+  "P": {},
+  "why": "baked",
+  "sent": "But time already spent is gone."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE FIX",
+  "label": "CHOOSE YOUR FUTURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't sacrifice your future for a past that wasn't good."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET GO",
+  "P": {},
+  "why": "baked",
+  "sent": "Let go."
+ }
+]

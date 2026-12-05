@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "GASLIGHTING",
+  "P": {},
+  "why": "baked",
+  "sent": "Gaslighting is a form of psychological abuse where they make you question your own reality."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "\"YOU ARE CRAZY\"",
+  "P": {},
+  "why": "baked",
+  "sent": "You hear things like 'You are crazy' or 'That never happened.' They rewrite history to make you the villain."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "TRUST YOUR MEMORY",
+  "P": {},
+  "why": "baked",
+  "sent": "Trust your memory."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "CUT OFF THE DOUBT",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone constantly makes you doubt yourself, cut them off."
+ }
+]

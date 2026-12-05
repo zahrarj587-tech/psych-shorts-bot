@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "THE PUSH-PULL TACTIC",
+  "P": {},
+  "why": "baked",
+  "sent": "The push-pull technique is a psychological tactic to create attraction."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "INTEREST, THEN DISTANCE",
+  "P": {},
+  "why": "baked",
+  "sent": "You show interest, then pull away."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "MYSTERY AND CHALLENGE",
+  "P": {},
+  "why": "baked",
+  "sent": "It creates a sense of mystery and challenge."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "WORTH THE EFFORT",
+  "P": {},
+  "why": "baked",
+  "sent": "People value what they have to work for."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "TOO EASY, LESS VALUE",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you are too available, you lose value."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE FIX",
+  "label": "A LITTLE MYSTERY",
+  "P": {},
+  "why": "baked",
+  "sent": "In dating, a little mystery goes a long way."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PRESENT, NOT CLINGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Be present, but don't be clingy."
+ }
+]

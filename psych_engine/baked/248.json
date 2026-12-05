@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "door",
+  "kicker": "THE HOOK",
+  "label": "DELETE THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "The fastest way to get over someone is to delete them."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "NO CONTACT",
+  "P": {},
+  "why": "baked",
+  "sent": "No contact."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "BLOCK THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Block them."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP FEEDING THE PAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Time heals, but only if you stop feeding the pain."
+ }
+]

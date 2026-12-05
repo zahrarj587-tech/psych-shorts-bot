@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "pulse",
+  "kicker": "THE HOOK",
+  "label": "NERVOUS HANDS TO NECK",
+  "P": {},
+  "why": "baked",
+  "sent": "When people are nervous or feeling insecure, they often touch their neck or collar."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "A SELF-SOOTHING GESTURE",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a self-soothing gesture, a remnant of primate behavior to protect the throat."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE IDEA",
+  "label": "ANXIOUS OR DEFENSIVE",
+  "P": {},
+  "why": "baked",
+  "sent": "If you see someone doing this during a negotiation or a conversation, it means they are feeling anxious or defensive."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE TIME TO PUSH",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the perfect time to push your point."
+ }
+]

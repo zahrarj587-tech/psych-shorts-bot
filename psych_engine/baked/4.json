@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "OPEN TABS DRAIN YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain treats unfinished tasks like open tabs draining your battery."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "OPEN LOOPS",
+  "P": {},
+  "why": "baked",
+  "sent": "Even when you are resting, open loops keep pulling attention in the background."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE FIX",
+  "label": "WRITE THE NEXT STEP",
+  "P": {},
+  "why": "baked",
+  "sent": "Writing down the very next action closes the loop and frees mental energy."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "CLEAR THE TABS",
+  "P": {},
+  "why": "baked",
+  "sent": "Clear the open tabs before you try to relax."
+ }
+]

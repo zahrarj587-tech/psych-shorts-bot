@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "ripple",
+  "kicker": "THE HOOK",
+  "label": "THE FLOW STATE",
+  "P": {},
+  "why": "baked",
+  "sent": "Flow is the state of total immersion in an activity."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE PROBLEM",
+  "label": "LOSE TIME AND SELF",
+  "P": {},
+  "why": "baked",
+  "sent": "You lose sense of time and self."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "PEAK PERFORMANCE",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the secret to high performance and happiness."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "CLEAR GOAL, FEEDBACK",
+  "P": {},
+  "why": "baked",
+  "sent": "To enter flow, you need a clear goal, immediate feedback, and a challenge that matches your skills."
+ }
+]

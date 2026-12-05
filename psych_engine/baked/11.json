@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "WILLPOWER RUNS LOW",
+  "P": {},
+  "why": "baked",
+  "sent": "By the end of the day, your willpower isn't gone."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "SPENT ONE CHOICE A TIME",
+  "P": {},
+  "why": "baked",
+  "sent": "It's just been spent, one small decision at a time."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "EVERY CHOICE DRAINS YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Every choice, even picking what to eat, drains the same mental resource."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE TAKEAWAY",
+  "label": "DECIDE EARLY",
+  "P": {},
+  "why": "baked",
+  "sent": "Make your most important decisions early, while that resource is still full."
+ }
+]

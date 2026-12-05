@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "CARE LESS, GET RESPECT",
+  "P": {},
+  "why": "baked",
+  "sent": "The less you care about what people think, the more they respect you."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "IT'S A PARADOX",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a paradox."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "APPROVAL LOOKS WEAK",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "When you seek approval, you appear weak and needy."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "INDIFFERENCE IS STRONG",
+  "P": {},
+  "why": "baked",
+  "sent": "When you are indifferent to their opinions, you appear strong and independent."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE IDEA",
+  "label": "THEY LIKE INDEPENDENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "People are attracted to those who don't need them."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "STOP TRYING TO IMPRESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop trying to impress."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "JUST BE YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "Just be yourself."
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "SPACE SHOWS CONFIDENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "Taking up physical space projects confidence."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "SLOUCHING SIGNALS LOW",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you slouch and make yourself small, you signal low status."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "SPREAD OUT = DOMINANT",
+  "P": {},
+  "why": "baked",
+  "sent": "If you sit with your legs spread and arms wide, you signal dominance."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "THE POWER POSE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is called a 'power pose'."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "POSTURE TRICKS THE BRAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Even if you don't feel confident, your posture can trick your brain into believing it."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE FIX",
+  "label": "SIT TALL",
+  "P": {},
+  "why": "baked",
+  "sent": "Sit tall."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "OWN YOUR SPACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Own your space."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "IF EVERYONE DOES IT",
+  "P": {},
+  "why": "baked",
+  "sent": "If everyone is doing it, it must be right."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE PROBLEM",
+  "label": "SOCIAL PROOF",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Social Proof."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "WE COPY OTHERS",
+  "P": {},
+  "why": "baked",
+  "sent": "We look to others to determine the correct behavior, especially in uncertain situations."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "REVIEWS AND INFLUENCERS",
+  "P": {},
+  "why": "baked",
+  "sent": "That's why companies use reviews and influencers."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "THE CROWD CAN BE WRONG",
+  "P": {},
+  "why": "baked",
+  "sent": "Be aware: the crowd is not always right."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "THINK BEFORE YOU FOLLOW",
+  "P": {},
+  "why": "baked",
+  "sent": "Think for yourself before you follow."
+ }
+]

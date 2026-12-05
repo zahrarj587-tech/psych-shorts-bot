@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "THE 100 BLOWS BEFORE",
+  "P": {},
+  "why": "baked",
+  "sent": "It is not the final blow of the hammer that breaks the stone, but the 100 blows before it."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "GIVE UP, AND YOU LOSE",
+  "P": {},
+  "why": "baked",
+  "sent": "If you give up too early, you lose."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "KEEP SWINGING",
+  "P": {},
+  "why": "baked",
+  "sent": "Success comes to those who keep swinging even when they see no results."
+ }
+]

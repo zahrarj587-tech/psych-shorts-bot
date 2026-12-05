@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "door",
+  "kicker": "THE HOOK",
+  "label": "WINNING MEANS LEAVING",
+  "P": {},
+  "why": "baked",
+  "sent": "Sometimes, winning means walking away."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "SKIP THE ARGUMENTS",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't have to argue with every person who provokes you."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOUR PEACE COMES FIRST",
+  "P": {},
+  "why": "baked",
+  "sent": "Your peace is more important."
+ }
+]

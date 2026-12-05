@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "steps",
+  "kicker": "THE HOOK",
+  "label": "THE YES LADDER",
+  "P": {},
+  "why": "baked",
+  "sent": "The Yes Ladder is a sales and persuasion technique."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "ASK EASY QUESTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "You ask a series of questions where the answer is obviously 'yes'."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "A STATE OF AGREEMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "This puts the person in a state of agreement."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "THEN ASK THE BIG ONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Once they are used to saying yes, you ask your main question."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "PRIMED TO SAY YES",
+  "P": {},
+  "why": "baked",
+  "sent": "They are psychologically primed to say yes again."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "USED IN SALES AND DATING",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a powerful tactic used in sales, dating, and influence."
+ }
+]

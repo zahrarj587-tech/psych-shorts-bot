@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "network",
+  "kicker": "THE HOOK",
+  "label": "OTHERS LOOK BETTER",
+  "P": {},
+  "why": "baked",
+  "sent": "You're not sad because your life is bad."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "THE HIGHLIGHT REEL",
+  "P": {},
+  "why": "baked",
+  "sent": "You're sad because you're comparing it to a highlight reel."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "ONLY THE PEAKS",
+  "P": {},
+  "why": "baked",
+  "sent": "Social media shows curated peaks, never the average, boring afternoon."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU ALWAYS LOSE",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Compare your full story to someone else's highlight and you will always lose."
+ }
+]

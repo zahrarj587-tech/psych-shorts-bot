@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "KEEP YOUR PLANS QUIET",
+  "P": {},
+  "why": "baked",
+  "sent": "If you tell people your plans, they will try to talk you out of them."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THEY PROJECT THEIR FEARS",
+  "P": {},
+  "why": "baked",
+  "sent": "They project their own fears onto you."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE IDEA",
+  "label": "WORK IN SILENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "The most successful people work in silence."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE TAKEAWAY",
+  "label": "KEEP DREAMS PRIVATE",
+  "P": {},
+  "why": "baked",
+  "sent": "Keep your dreams private until they are unignorable."
+ }
+]

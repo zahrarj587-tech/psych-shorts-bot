@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "FOMO IS A DOPAMINE TRAP",
+  "P": {},
+  "why": "baked",
+  "sent": "FOMO (Fear of Missing Out) is a dopamine trap."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "THE HIGHLIGHT REEL",
+  "P": {},
+  "why": "baked",
+  "sent": "Social media shows you a highlight reel, making you feel like everyone else is living a better life."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "IT'S A LIE",
+  "P": {},
+  "why": "baked",
+  "sent": "It\u2019s a lie."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "COMPARING MAKES MISERY",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "The more you compare, the more miserable you become."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DELETE THE APP",
+  "P": {},
+  "why": "baked",
+  "sent": "Delete the app."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "FOCUS ON YOUR REALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus on your own reality."
+ }
+]

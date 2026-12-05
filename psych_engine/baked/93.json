@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "THE 5 TO 1 RATIO",
+  "P": {},
+  "why": "baked",
+  "sent": "Dr. John Gottman found that for a relationship to last, there must be 5 positive interactions for every 1 negative interaction during a conflict."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE PROBLEM",
+  "label": "LOVE VS CONTEMPT",
+  "P": {},
+  "why": "baked",
+  "sent": "It's about the balance of love and contempt."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "MOSTLY NEGATIVE, FAILING",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If your relationship is mostly negative, it's on life support."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "BUILD ON GOOD MOMENTS",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus on the good moments to build a strong foundation."
+ }
+]

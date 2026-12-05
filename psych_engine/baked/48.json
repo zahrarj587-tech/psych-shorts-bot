@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "NOT WANTED, NOT RELEASED",
+  "P": {},
+  "why": "baked",
+  "sent": "They don't want you, but they don't want you to move on."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "BREADCRUMBING",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Breadcrumbing."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "TINY CRUMBS OF ATTENTION",
+  "P": {},
+  "why": "baked",
+  "sent": "They throw you tiny crumbs of attention to keep you hooked."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "JUST ENOUGH HOPE",
+  "P": {},
+  "why": "baked",
+  "sent": "They give just enough to keep your hope alive."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "BLOCK THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "Block them."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP PLAYING",
+  "P": {},
+  "why": "baked",
+  "sent": "The only way to win this game is to stop playing."
+ }
+]

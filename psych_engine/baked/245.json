@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "TOUGHNESS IS BUILT",
+  "P": {},
+  "why": "baked",
+  "sent": "Mental toughness is built in discomfort."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "BUILD MENTAL MUSCLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Every time you overcome a small struggle, you build mental muscle."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "EMBRACE DISCOMFORT",
+  "P": {},
+  "why": "baked",
+  "sent": "Embrace it."
+ }
+]

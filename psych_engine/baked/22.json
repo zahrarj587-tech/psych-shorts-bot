@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "versus",
+  "kicker": "THE HOOK",
+  "label": "BELIEFS VS ACTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "When your actions don't match your beliefs, your brain feels uncomfortable."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "COGNITIVE DISSONANCE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Cognitive Dissonance."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "YOUR BRAIN MAKES EXCUSES",
+  "P": {},
+  "why": "baked",
+  "sent": "To resolve it, your brain makes up excuses."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE FIX",
+  "label": "IT'S NOT THAT DANGEROUS",
+  "P": {},
+  "why": "baked",
+  "sent": "For example, if you smoke, you might tell yourself it's not that dangerous."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "SEE THROUGH THE EXCUSES",
+  "P": {},
+  "why": "baked",
+  "sent": "Recognize when your brain is twisting reality to protect your ego."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "steps",
+  "kicker": "THE HOOK",
+  "label": "THE YES LADDER",
+  "P": {},
+  "why": "baked",
+  "sent": "The Yes Ladder is a persuasion technique."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "ASK EASY QUESTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Ask a series of questions where the answer is obviously yes."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "A STATE OF AGREEMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "This puts the person in a state of agreement."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEN ASK THE BIG ONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Once they are used to saying yes, they will agree to your main request."
+ }
+]

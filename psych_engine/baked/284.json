@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "SHADOW WORK",
+  "P": {},
+  "why": "baked",
+  "sent": "Shadow work is facing the parts of yourself you hate."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "ANGER, JEALOUSY, SHAME",
+  "P": {},
+  "why": "baked",
+  "sent": "The anger, the jealousy, the shame."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "DON'T SUPPRESS THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't suppress them."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "ACKNOWLEDGE THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "You acknowledge them."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "ACCEPT YOUR DARKNESS",
+  "P": {},
+  "why": "baked",
+  "sent": "By accepting your darkness, you become whole."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE WAY OUT IS THROUGH",
+  "P": {},
+  "why": "baked",
+  "sent": "The only way out is through."
+ }
+]

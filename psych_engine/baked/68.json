@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "TOO PERFECT TO BE REAL",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone seems too perfect and likes exactly what you like, be careful."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THEY MIGHT BE MIRRORING",
+  "P": {},
+  "why": "baked",
+  "sent": "They might be mirroring you."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE IDEA",
+  "label": "COPIED WORDS AND MOVES",
+  "P": {},
+  "why": "baked",
+  "sent": "Manipulators copy your body language, your words, and your interests to build a fake connection."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE IDEA",
+  "label": "A FAKE CONNECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "They want you to feel like you've known them forever."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "LOWERING YOUR DEFENSES",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a tactic to lower your defenses."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "WATCH ACTIONS, NOT WORDS",
+  "P": {},
+  "why": "baked",
+  "sent": "Watch their actions, not their words."
+ }
+]

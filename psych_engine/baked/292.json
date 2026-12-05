@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "DON'T ARGUE WITH FACTS",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't argue with facts."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE PROBLEM",
+  "label": "ASK QUESTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Ask questions."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "THE SOCRATIC METHOD",
+  "P": {},
+  "why": "baked",
+  "sent": "The Socratic method involves asking a series of questions to expose the flaws in someone's logic."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEY DEFEAT THEMSELVES",
+  "P": {},
+  "why": "baked",
+  "sent": "They will defeat themselves in the argument."
+ }
+]

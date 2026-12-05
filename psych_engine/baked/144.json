@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "BLAME GIVES AWAY POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "The moment you blame someone else for your problems, you give them power over you."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "YOU BECOME THE VICTIM",
+  "P": {},
+  "why": "baked",
+  "sent": "You become a victim."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE IDEA",
+  "label": "CHANGE YOUR REACTION",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot change what happened to you, but you can change how you react."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "OWN YOUR LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "Taking extreme ownership of your life is terrifying, but it's the only way to gain freedom."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "STOP COMPLAINING",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop complaining."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "START FIXING",
+  "P": {},
+  "why": "baked",
+  "sent": "Start fixing."
+ }
+]

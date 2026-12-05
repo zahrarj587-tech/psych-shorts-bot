@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "NO PEACE IN A CROWD",
+  "P": {},
+  "why": "baked",
+  "sent": "You can't find peace in a crowd."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "FIND IT WITHIN",
+  "P": {},
+  "why": "baked",
+  "sent": "You have to find it within yourself."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "ENJOY YOUR OWN COMPANY",
+  "P": {},
+  "why": "baked",
+  "sent": "Learning to enjoy your own company is a superpower."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "NO NEED FOR APPROVAL",
+  "P": {},
+  "why": "baked",
+  "sent": "It means you don't depend on external validation."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "YOU'RE WORTHY ALONE",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need people to entertain you or make you feel worthy."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "NEVER STAY OUT OF FEAR",
+  "P": {},
+  "why": "baked",
+  "sent": "When you are comfortable being alone, you never stay in toxic relationships out of fear."
+ }
+]

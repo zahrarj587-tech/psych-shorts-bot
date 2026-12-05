@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE HOOK",
+  "label": "NOT EVERYONE IS WATCHING",
+  "P": {},
+  "why": "baked",
+  "sent": "You think everyone is watching you, but they're not."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "THE SPOTLIGHT EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Spotlight Effect."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "YOU OVERRATE ATTENTION",
+  "P": {},
+  "why": "baked",
+  "sent": "People overestimate how much others notice them."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "FLAWS FEEL HUGE",
+  "P": {},
+  "why": "baked",
+  "sent": "When you walk into a room, your brain magnifies your flaws and actions."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE FIX",
+  "label": "THEIR OWN SPOTLIGHT",
+  "P": {},
+  "why": "baked",
+  "sent": "In reality, everyone is too busy worrying about their own spotlight to notice yours."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP FEARING JUDGMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop worrying about being judged."
+ }
+]

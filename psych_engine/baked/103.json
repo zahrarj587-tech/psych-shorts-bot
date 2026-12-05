@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "brain",
+  "kicker": "THE HOOK",
+  "label": "THE NEGATIVITY BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "Our brains are wired to remember negative experiences more vividly than positive ones."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "THE NEGATIVITY BIAS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Negativity Bias."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "A SURVIVAL MECHANISM",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a survival mechanism."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "ANXIOUS AND DEPRESSED",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "But it can also make us anxious and depressed."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "TRAIN YOUR BRAIN",
+  "P": {},
+  "why": "baked",
+  "sent": "You have to actively train your brain to look for the good."
+ },
+ {
+  "layout": "grid",
+  "kicker": "THE TAKEAWAY",
+  "label": "WRITE THREE GOOD THINGS",
+  "P": {},
+  "why": "baked",
+  "sent": "Write down three positive things every day to balance your brain."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "THE FIRST PRICE",
+  "P": {},
+  "why": "baked",
+  "sent": "The first number you see controls every price you accept after it."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "THE ANCHORING EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the anchoring effect, and it works even when the first number is random."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "THE DISCOUNT ILLUSION",
+  "P": {},
+  "why": "baked",
+  "sent": "A discount looks bigger next to a high original price, even if the final cost is the same."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE FIRST OFFER SETS IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Before you negotiate anything, know that the first offer sets the frame."
+ }
+]

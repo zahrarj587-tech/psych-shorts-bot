@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "hourglass",
+  "kicker": "THE HOOK",
+  "label": "THE FUTURE IS UNKNOWN",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot control the future."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE PROBLEM",
+  "label": "CONTROL CREATES ANXIETY",
+  "P": {},
+  "why": "baked",
+  "sent": "Trying to control it creates anxiety."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "ACCEPT THE UNKNOWN",
+  "P": {},
+  "why": "baked",
+  "sent": "Accept the uncertainty."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "AN ADVENTURE, NO SCRIPT",
+  "P": {},
+  "why": "baked",
+  "sent": "Life is an adventure, not a script."
+ }
+]

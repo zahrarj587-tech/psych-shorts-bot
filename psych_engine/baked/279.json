@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "EXTERNAL LOCUS",
+  "P": {},
+  "why": "baked",
+  "sent": "If you believe external forces control your life, you have an external locus of control."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "IT LEADS TO DEPRESSION",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "You will be depressed."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "INTERNAL LOCUS",
+  "P": {},
+  "why": "baked",
+  "sent": "If you believe you control your life, you have an internal locus."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "TAKE FULL RESPONSIBILITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Take extreme responsibility."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "AUTHOR OF YOUR LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "You are the author of your life."
+ }
+]

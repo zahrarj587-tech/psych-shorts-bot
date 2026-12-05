@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "target",
+  "kicker": "THE HOOK",
+  "label": "WIN WITHOUT FIGHTING",
+  "P": {},
+  "why": "baked",
+  "sent": "The supreme art of war is to subdue the enemy without fighting."
+ },
+ {
+  "layout": "timepass",
+  "kicker": "THE PROBLEM",
+  "label": "STILL TRUE TODAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Sun Tzu said this 2,000 years ago, but it's still true in life."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "AVOID PETTY ARGUMENTS",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't get dragged into petty arguments."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "SKIP THE REVENGE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't seek revenge."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "THE BEST REVENGE",
+  "P": {},
+  "why": "baked",
+  "sent": "The best revenge is massive success."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "LIVE SO WELL",
+  "P": {},
+  "why": "baked",
+  "sent": "Live your life so well that they are irrelevant."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "IGNORING IS POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "Ignoring someone is the ultimate power move."
+ }
+]

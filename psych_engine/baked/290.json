@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "hourglass",
+  "kicker": "THE HOOK",
+  "label": "THE LONGEST-LIVED PEOPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Researchers studied the longest-living people in the world."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "NO MAGIC PILL",
+  "P": {},
+  "why": "baked",
+  "sent": "They didn't find a magic pill."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "COMMUNITY AND PURPOSE",
+  "P": {},
+  "why": "baked",
+  "sent": "They found community, purpose, and a mostly plant-based diet."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "CONNECTION EXTENDS LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "Connection is the most powerful longevity drug."
+ }
+]

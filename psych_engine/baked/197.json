@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "loop",
+  "kicker": "THE HOOK",
+  "label": "STUCK OVERTHINKING",
+  "P": {},
+  "why": "baked",
+  "sent": "You are stuck because you are overthinking."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE PROBLEM",
+  "label": "LIFE IS A RIVER",
+  "P": {},
+  "why": "baked",
+  "sent": "Life is a river."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "JUMP IN",
+  "P": {},
+  "why": "baked",
+  "sent": "Jump in, and the current will guide you."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "MAKE A DECISION",
+  "P": {},
+  "why": "baked",
+  "sent": "Make a decision."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "MISTAKES BEAT NOTHING",
+  "P": {},
+  "why": "baked",
+  "sent": "It's better to make a mistake than nothing."
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "NOT TIRED, DEHYDRATED",
+  "P": {},
+  "why": "baked",
+  "sent": "You are not tired; you are dehydrated."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "A 2% DROP HITS HARD",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Even a 2% drop in hydration can cause brain fog, fatigue, and lack of focus."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE IDEA",
+  "label": "CHRONICALLY DEHYDRATED",
+  "P": {},
+  "why": "baked",
+  "sent": "Most people walk around chronically dehydrated."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "WATER BEFORE COFFEE",
+  "P": {},
+  "why": "baked",
+  "sent": "Drink water before you drink coffee."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE FIX",
+  "label": "KEEP WATER NEARBY",
+  "P": {},
+  "why": "baked",
+  "sent": "Keep a water bottle with you at all times."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE CHEAPEST BOOST",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the cheapest and most effective performance enhancer."
+ }
+]

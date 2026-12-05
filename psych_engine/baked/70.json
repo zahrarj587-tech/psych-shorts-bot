@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "lock",
+  "kicker": "THE HOOK",
+  "label": "STONEWALLING",
+  "P": {},
+  "why": "baked",
+  "sent": "When someone ignores you to punish you, it's called stonewalling."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "MADE TO FEEL INVISIBLE",
+  "P": {},
+  "why": "baked",
+  "sent": "It's a form of emotional abuse designed to make you feel invisible and desperate for their attention."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE IDEA",
+  "label": "SILENCE AS A WEAPON",
+  "P": {},
+  "why": "baked",
+  "sent": "They use silence as a weapon to maintain power."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "GIVE SILENCE BACK",
+  "P": {},
+  "why": "baked",
+  "sent": "The best response is to give them silence back."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "STAY UNBOTHERED",
+  "P": {},
+  "why": "baked",
+  "sent": "Show them you are unbothered."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "THEY HATE LOSING CONTROL",
+  "P": {},
+  "why": "baked",
+  "sent": "They hate losing control."
+ }
+]

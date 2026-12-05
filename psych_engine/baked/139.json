@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "versus",
+  "kicker": "THE HOOK",
+  "label": "THE ABUNDANCE MINDSET",
+  "P": {},
+  "why": "baked",
+  "sent": "Poor people think in scarcity: 'There is only one pie, and someone else is taking my slice.' Rich people think in abundance: 'I can bake a bigger pie.' Your mindset shapes your reality."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "THE SCARCITY LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "If you are stuck in a scarcity loop, you will always be broke."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE FIX",
+  "label": "SHIFT YOUR FOCUS",
+  "P": {},
+  "why": "baked",
+  "sent": "Shift your focus from what you lack to what you can create."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE RULE",
+  "label": "VALUE COMES FIRST",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Money flows where value is created."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "THE LYING MYTH",
+  "P": {},
+  "why": "baked",
+  "sent": "You've probably heard that looking up and to the right means someone is lying."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THAT'S A MYTH",
+  "P": {},
+  "why": "baked",
+  "sent": "That's a myth."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "DECEPTION IS SUBTLE",
+  "P": {},
+  "why": "baked",
+  "sent": "The real signs of deception are subtle."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "A CLUSTER OF SIGNS",
+  "P": {},
+  "why": "baked",
+  "sent": "It's not one specific gesture, but a cluster of behaviors."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "LOOK FOR INCONSISTENCY",
+  "P": {},
+  "why": "baked",
+  "sent": "Look for inconsistencies."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "WORDS VS BODY",
+  "P": {},
+  "why": "baked",
+  "sent": "If their words say 'I'm fine', but their voice is trembling and their hands are shaking, they are not fine."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "TRUST THE PHYSICAL CUES",
+  "P": {},
+  "why": "baked",
+  "sent": "Trust the physical cues."
+ }
+]

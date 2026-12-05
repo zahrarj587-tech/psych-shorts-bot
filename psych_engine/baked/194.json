@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "NO ONE IS COMING",
+  "P": {},
+  "why": "baked",
+  "sent": "No one is coming to save you."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "YOU OWN YOUR LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "You are responsible for your life."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP PLAYING VICTIM",
+  "P": {},
+  "why": "baked",
+  "sent": "Once you accept this, you stop playing the victim and start taking action."
+ }
+]

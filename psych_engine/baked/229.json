@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "DESIGNED TO DISTRACT",
+  "P": {},
+  "why": "baked",
+  "sent": "The world is designed to distract you."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE PROBLEM",
+  "label": "DEVELOP TUNNEL VISION",
+  "P": {},
+  "why": "baked",
+  "sent": "If you want to be successful, develop tunnel vision."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "ONE THING ONLY",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus on one thing and ignore everything else."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DELETE, CANCEL, WORK",
+  "P": {},
+  "why": "baked",
+  "sent": "Delete the apps, cancel the plans, and get to work."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "FOCUS IS A SUPERPOWER",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus is the new superpower."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "YOU SET A BOUNDARY",
+  "P": {},
+  "why": "baked",
+  "sent": "When you set a boundary, a manipulator will suddenly become the victim."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "THEY CRY VICTIM",
+  "P": {},
+  "why": "baked",
+  "sent": "They will cry, accuse you of being cruel, and try to make you feel guilty."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "A PRESSURE TACTIC",
+  "P": {},
+  "why": "baked",
+  "sent": "This is a tactic to make you drop your boundary."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "DON'T FALL FOR IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Do not fall for it."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "BOUNDARIES PROTECT YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Your boundaries are for your protection, not their comfort."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "STAY FIRM",
+  "P": {},
+  "why": "baked",
+  "sent": "Stay firm and watch them reveal their true colors."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "NOT FEAR OF FAILURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Most people don't fear failure."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "FEAR OF LOOKING FOOLISH",
+  "P": {},
+  "why": "baked",
+  "sent": "They fear looking foolish."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "IT'S NOT LAZINESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Procrastination is rarely about laziness."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "PROTECT YOUR SELF-IMAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "It is an emotional shield protecting your self-image from uncertainty."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE FIX",
+  "label": "THE WAIT GROWS HEAVIER",
+  "P": {},
+  "why": "baked",
+  "sent": "The longer you wait, the heavier the task feels in your mind."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "SHRINK THE FIRST STEP",
+  "P": {},
+  "why": "baked",
+  "sent": "Shrink the first step so small that starting takes less than two minutes."
+ }
+]

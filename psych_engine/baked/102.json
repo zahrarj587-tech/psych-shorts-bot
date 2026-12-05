@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "THE DOPAMINE LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Dopamine is not the reward; it's the anticipation of the reward."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "FEEDS USE IT ON YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Social media companies use this against you."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "EVERY SCROLL SURPRISES",
+  "P": {},
+  "why": "baked",
+  "sent": "Every time you scroll, you don't know what you're going to see."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "UNCERTAINTY HOOKS YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "That uncertainty keeps you hooked."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE FIX",
+  "label": "BREAK THE LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Break the loop."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "TAKE BACK YOUR ATTENTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Delete the apps, set a timer, and take back control of your attention."
+ }
+]

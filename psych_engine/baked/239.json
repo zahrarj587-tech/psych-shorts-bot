@@ -1,0 +1,36 @@
+[
+ {
+  "layout": "battery",
+  "kicker": "THE HOOK",
+  "label": "IT SAYS DO NOTHING",
+  "P": {},
+  "why": "baked",
+  "sent": "Depression makes you want to do nothing."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE PROBLEM",
+  "label": "DOING NOTHING WORSENS IT",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "But doing nothing makes it worse."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "ACTION BRINGS MOTIVATION",
+  "P": {},
+  "why": "baked",
+  "sent": "The motivation comes after the action."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE TAKEAWAY",
+  "label": "START TO FEEL GOOD",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need to feel good to start; you need to start to feel good."
+ }
+]

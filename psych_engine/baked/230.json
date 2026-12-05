@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "target",
+  "kicker": "THE HOOK",
+  "label": "THE LION'S TARGET",
+  "P": {},
+  "why": "baked",
+  "sent": "When a lion hunts, it doesn't chase every animal."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "ONE TARGET, ALL IN",
+  "P": {},
+  "why": "baked",
+  "sent": "It picks one target and goes all in."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE IDEA",
+  "label": "BE LIKE THE LION",
+  "P": {},
+  "why": "baked",
+  "sent": "Be like the lion."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE IDEA",
+  "label": "DON'T SPREAD THIN",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't spread yourself thin."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "ONE GOAL, ALL YOU HAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Pick one goal and give it everything you have."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "OBSESSION BRINGS MASTERY",
+  "P": {},
+  "why": "baked",
+  "sent": "Obsession is the key to mastery."
+ }
+]

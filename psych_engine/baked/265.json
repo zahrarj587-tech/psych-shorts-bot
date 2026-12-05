@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "RULES KEEP YOU AVERAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "The rules are designed to keep you average."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "CHANGERS BREAK RULES",
+  "P": {},
+  "why": "baked",
+  "sent": "The people who change the world break the rules."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "BUILD YOUR OWN PATH",
+  "P": {},
+  "why": "baked",
+  "sent": "Build your own path."
+ }
+]

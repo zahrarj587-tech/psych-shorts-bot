@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "STAY CALM UNDER STRESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Calmness isn't the absence of stress."
+ },
+ {
+  "layout": "dial",
+  "kicker": "THE PROBLEM",
+  "label": "CONTROL REACTION SPEED",
+  "P": {},
+  "why": "baked",
+  "sent": "It's controlling your reaction speed."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "THE FIRST THREE SECONDS",
+  "P": {},
+  "why": "baked",
+  "sent": "Most emotional regret happens in the first three seconds after a trigger."
+ },
+ {
+  "layout": "dial",
+  "kicker": "THE FIX",
+  "label": "DELAY YOUR REPLY",
+  "P": {},
+  "why": "baked",
+  "sent": "When you delay your reply, emotions lose momentum and logic catches up."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "OWN THE SITUATION",
+  "P": {},
+  "why": "baked",
+  "sent": "Slow down the response, and you own the situation."
+ }
+]

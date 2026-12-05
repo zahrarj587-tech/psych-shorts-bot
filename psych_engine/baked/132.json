@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "shield",
+  "kicker": "THE HOOK",
+  "label": "LEADERS DON'T SHOUT",
+  "P": {},
+  "why": "baked",
+  "sent": "True leaders don't need to shout."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "RESPECT FROM PRESENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "They command respect through their presence."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "CALM, LISTENING, STEADY",
+  "P": {},
+  "why": "baked",
+  "sent": "They speak calmly, listen intently, and rarely react emotionally."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "SECURE IN THEIR POWER",
+  "P": {},
+  "why": "baked",
+  "sent": "They are not easily offended because they are secure in their power."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE FIX",
+  "label": "TRUST YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "When you stop seeking external validation and trust yourself, you naturally attract followers."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE CALM IN THE STORM",
+  "P": {},
+  "why": "baked",
+  "sent": "Be the calm in the storm."
+ }
+]

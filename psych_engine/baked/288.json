@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "LOSING YOUR IDENTITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Codependency is when you lose your identity in someone else."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "THEIR HAPPINESS IS YOURS",
+  "P": {},
+  "why": "baked",
+  "sent": "Their happiness becomes yours."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "THEIR PAIN CRUSHES YOU",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Their pain destroys you."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "YOU CAN'T FIX THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "You cannot fix them."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE FIX",
+  "label": "SAVE YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "You must save yourself."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "LOVE ISN'T A RESCUE",
+  "P": {},
+  "why": "baked",
+  "sent": "Love is not a rescue mission."
+ }
+]

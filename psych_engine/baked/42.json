@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "bars_down",
+  "kicker": "THE HOOK",
+  "label": "HARD WORK CAN STILL FAIL",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "You can work harder than anyone else and still fail."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "STRATEGY, LUCK, TIMING",
+  "P": {},
+  "why": "baked",
+  "sent": "Success is not just about effort; it's about strategy, luck, and timing."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE IDEA",
+  "label": "THE WORLD OWES NOTHING",
+  "P": {},
+  "why": "baked",
+  "sent": "The world owes you nothing."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DROP THE ENTITLEMENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop feeling entitled to success just because you worked hard."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "WORK SMART, NETWORK",
+  "P": {},
+  "why": "baked",
+  "sent": "Start working smart and networking."
+ }
+]

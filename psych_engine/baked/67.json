@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "mask",
+  "kicker": "THE HOOK",
+  "label": "THE MASK OF SANITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Psychopaths don't look like monsters."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE PROBLEM",
+  "label": "CHARMING AND LIKED",
+  "P": {},
+  "why": "baked",
+  "sent": "They are often charming, charismatic, and well-liked."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "A MASK TO FIT IN",
+  "P": {},
+  "why": "baked",
+  "sent": "They wear a mask of sanity to fit into society."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "BEHIND CLOSED DOORS",
+  "P": {},
+  "why": "baked",
+  "sent": "Behind closed doors, they are cold and calculating."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "DON'T TRUST THE CHARM",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't trust the charm."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE FIX",
+  "label": "SEE HOW THEY TREAT ALL",
+  "P": {},
+  "why": "baked",
+  "sent": "Look at how they treat people who can do nothing for them."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE TRUE FACE",
+  "P": {},
+  "why": "baked",
+  "sent": "That reveals their true face."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "funnel",
+  "kicker": "THE HOOK",
+  "label": "THE DEEP WORK",
+  "P": {},
+  "why": "baked",
+  "sent": "The ability to focus without distraction is a superpower."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE METHOD",
+  "label": "PHONE OFF, TABS CLOSED",
+  "P": {},
+  "why": "baked",
+  "sent": "Turn off your phone, close the tabs, and dive deep."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TAKEAWAY",
+  "label": "FOCUS IS THE NEW IQ",
+  "P": {},
+  "why": "baked",
+  "sent": "Focus is the new IQ."
+ }
+]

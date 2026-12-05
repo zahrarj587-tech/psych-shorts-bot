@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "ARGUING WITH STRANGERS",
+  "P": {},
+  "why": "baked",
+  "sent": "You spend hours arguing with strangers online."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "YOU CAN'T CHANGE THEM",
+  "P": {},
+  "why": "baked",
+  "sent": "You think you can change their minds."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE IDEA",
+  "label": "NOBODY CARES AS MUCH",
+  "P": {},
+  "why": "baked",
+  "sent": "The truth is, nobody cares about your opinion as much as you do."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE FIX",
+  "label": "BUSY WITH THEMSELVES",
+  "P": {},
+  "why": "baked",
+  "sent": "Most people are too busy worrying about themselves."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE TAKEAWAY",
+  "label": "STOP WASTING ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop wasting energy trying to win pointless arguments."
+ }
+]

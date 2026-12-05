@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "curve",
+  "kicker": "THE HOOK",
+  "label": "COMPOUND INTEREST",
+  "P": {},
+  "why": "baked",
+  "sent": "Compound interest is either the greatest force for wealth or poverty."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE PROBLEM",
+  "label": "SAVING WORKS FOR YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "When you save, it works for you."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "DEBT WORKS AGAINST YOU",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "When you take high-interest debt, it works against you."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "PAY OFF YOUR CARDS",
+  "P": {},
+  "why": "baked",
+  "sent": "Pay off your credit cards."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "LIVE BELOW YOUR MEANS",
+  "P": {},
+  "why": "baked",
+  "sent": "Live below your means."
+ }
+]

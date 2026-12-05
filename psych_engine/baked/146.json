@@ -1,0 +1,54 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "DO SOMETHING NICE",
+  "P": {},
+  "why": "baked",
+  "sent": "When you do something nice for someone, they feel a psychological need to repay you."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "THE LAW OF RECIPROCITY",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the law of reciprocity."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "GIVE FIRST",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "If you want something, give something first."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "VALUE WITH NO STRINGS",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Provide value without asking for anything in return."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE FIX",
+  "label": "IT COMES BACK",
+  "P": {},
+  "why": "baked",
+  "sent": "The universe has a way of giving it back to you."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "HOW NETWORKS GROW",
+  "P": {},
+  "why": "baked",
+  "sent": "This is how successful people build networks and make friends in high places."
+ }
+]

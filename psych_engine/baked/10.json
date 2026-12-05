@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "loop",
+  "kicker": "THE HOOK",
+  "label": "THE HABIT LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Every habit runs on the same loop: a cue, a routine, and a reward."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE PROBLEM",
+  "label": "REWARDS GET REPEATED",
+  "P": {},
+  "why": "baked",
+  "sent": "Your brain doesn't care if the habit is good or bad, it just repeats what gets rewarded."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "SWAP THE ROUTINE",
+  "P": {},
+  "why": "baked",
+  "sent": "To break one, keep the cue, insert a new routine, and still deliver a version of the reward."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "BREAK THE LOOP",
+  "P": {},
+  "why": "baked",
+  "sent": "Remove the loop entirely and the craving fades within weeks."
+ }
+]

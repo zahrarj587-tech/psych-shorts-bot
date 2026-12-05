@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "hourglass",
+  "kicker": "THE HOOK",
+  "label": "THE LONGEST-LIVED PEOPLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Researchers studied the longest-living people in the world (Blue Zones)."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE PROBLEM",
+  "label": "NO MAGIC PILL",
+  "P": {},
+  "why": "baked",
+  "sent": "They didn't find a magic pill."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE IDEA",
+  "label": "A LIFESTYLE",
+  "P": {},
+  "why": "baked",
+  "sent": "They found a lifestyle."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "PLANTS, MOVE, PURPOSE",
+  "P": {},
+  "why": "baked",
+  "sent": "They eat mostly plants, move naturally, have a sense of purpose, and belong to a community."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE IDEA",
+  "label": "CONNECTION EXTENDS LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "Connection is the most powerful longevity drug."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE FIX",
+  "label": "LONELINESS KILLS",
+  "P": {},
+  "why": "baked",
+  "sent": "Loneliness kills."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE TAKEAWAY",
+  "label": "FIND YOUR TRIBE",
+  "P": {},
+  "why": "baked",
+  "sent": "Find your tribe."
+ }
+]

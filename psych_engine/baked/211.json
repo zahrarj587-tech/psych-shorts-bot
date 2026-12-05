@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "paths",
+  "kicker": "THE HOOK",
+  "label": "THINK TWO STEPS AHEAD",
+  "P": {},
+  "why": "baked",
+  "sent": "The best thinkers think of the consequences of the consequences."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE PROBLEM",
+  "label": "PLAY THE LONG GAME",
+  "P": {},
+  "why": "baked",
+  "sent": "Always play the long game."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "BEYOND TODAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't just think about today."
+ }
+]

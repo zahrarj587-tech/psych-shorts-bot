@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "ripple",
+  "kicker": "THE HOOK",
+  "label": "A SPECK OF DUST",
+  "P": {},
+  "why": "baked",
+  "sent": "You are a tiny speck of dust on a rock hurtling through space."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE PROBLEM",
+  "label": "PROBLEMS ARE TINY",
+  "P": {},
+  "why": "baked",
+  "sent": "Your problems don't matter in the grand scheme of the universe."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "ENJOY THE JOURNEY",
+  "P": {},
+  "why": "baked",
+  "sent": "Enjoy the journey and be kind."
+ }
+]

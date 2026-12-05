@@ -1,0 +1,26 @@
+[
+ {
+  "layout": "ripple",
+  "kicker": "THE HOOK",
+  "label": "THE RIPPLE EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "Every action creates a ripple."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "SMALL STEPS",
+  "P": {},
+  "why": "baked",
+  "sent": "Make small, positive changes consistently."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT SPREADS",
+  "P": {},
+  "why": "baked",
+  "sent": "The ripples will eventually create a wave."
+ }
+]

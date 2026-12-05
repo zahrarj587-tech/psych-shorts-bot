@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "couple",
+  "kicker": "THE HOOK",
+  "label": "STAYING FOR THE YEARS",
+  "P": {},
+  "why": "baked",
+  "sent": "You stay in a bad relationship because of the time you invested."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "THE SUNK COST FALLACY",
+  "P": {},
+  "why": "baked",
+  "sent": "That's the sunk cost fallacy."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE IDEA",
+  "label": "SPENT TIME IS GONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Time already spent is gone."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE FIX",
+  "label": "CHOOSE YOUR FUTURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't sacrifice your future for a past that wasn't good."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "LET GO",
+  "P": {},
+  "why": "baked",
+  "sent": "Let go."
+ }
+]

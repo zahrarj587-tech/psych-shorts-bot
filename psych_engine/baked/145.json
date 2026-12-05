@@ -1,0 +1,60 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "THE DIGITAL ILLUSION",
+  "P": {},
+  "why": "baked",
+  "sent": "Social media is a highlight reel of fake lives."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE IDEA",
+  "label": "ONLY THE WINS",
+  "P": {},
+  "why": "baked",
+  "sent": "People only post their wins, never their losses."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE IDEA",
+  "label": "YOUR REAL VS THEIR BEST",
+  "P": {},
+  "why": "baked",
+  "sent": "You are comparing your behind-the-scenes to their highlight reel."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE RESULT",
+  "label": "A RECIPE FOR DEPRESSION",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "This is a recipe for depression."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE REMINDER",
+  "label": "DROWNING IN DEBT",
+  "P": {},
+  "why": "baked",
+  "sent": "Remember that the guy with the car might be drowning in debt."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE REMINDER",
+  "label": "BEHIND CLOSED DOORS",
+  "P": {},
+  "why": "baked",
+  "sent": "The couple might be fighting behind closed doors."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "PROTECT YOUR PEACE",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't let their fake reality destroy your real peace."
+ }
+]

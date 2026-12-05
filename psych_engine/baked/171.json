@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "FEAR AND GREED",
+  "P": {},
+  "why": "baked",
+  "sent": "The stock market is driven by fear and greed."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "GREED PUSHES PRICES UP",
+  "P": {},
+  "why": "baked",
+  "sent": "When everyone is greedy, prices are high."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "FEAR PUSHES PRICES DOWN",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "When everyone is fearful, prices are low."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE FIX",
+  "label": "THE CROWD BUYS HIGH",
+  "P": {},
+  "why": "baked",
+  "sent": "The masses buy high and sell low."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE TAKEAWAY",
+  "label": "BE A CONTRARIAN",
+  "P": {},
+  "why": "baked",
+  "sent": "To win, be a contrarian."
+ }
+]

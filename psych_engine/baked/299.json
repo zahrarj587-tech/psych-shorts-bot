@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "card",
+  "kicker": "THE HOOK",
+  "label": "SPACED REVIEW",
+  "P": {},
+  "why": "baked",
+  "sent": "You remember things better if you review them at spaced intervals."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE PROBLEM",
+  "label": "CRAMMING FAILS",
+  "P": {},
+  "why": "baked",
+  "sent": "Cramming doesn't work."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE IDEA",
+  "label": "DAY 1, DAY 3, WEEK 1",
+  "P": {},
+  "why": "baked",
+  "sent": "Review your notes after 1 day, then 3 days, then 1 week."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE SCIENCE OF LEARNING",
+  "P": {},
+  "why": "baked",
+  "sent": "It's the scientific way to learn."
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "layout": "stack",
+  "kicker": "THE HOOK",
+  "label": "RICH PEOPLE READ",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "Rich people read."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE PROBLEM",
+  "label": "POOR PEOPLE WATCH TV",
+  "P": {},
+  "why": "baked",
+  "sent": "Poor people watch TV."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE IDEA",
+  "label": "READING WIDENS YOUR MIND",
+  "P": {},
+  "why": "baked",
+  "sent": "Reading expands your mind and gives you new perspectives."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE IDEA",
+  "label": "NO NEED FOR 100 BOOKS",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't need to read 100 books a year."
+ },
+ {
+  "layout": "card",
+  "kicker": "THE FIX",
+  "label": "JUST 10 PAGES A DAY",
+  "P": {},
+  "why": "baked",
+  "sent": "Just read 10 pages a day."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TAKEAWAY",
+  "label": "IT CHANGES YOUR LIFE",
+  "P": {},
+  "why": "baked",
+  "sent": "It will change your life."
+ }
+]

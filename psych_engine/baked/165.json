@@ -1,0 +1,68 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "COMFORT BLOCKS GROWTH",
+  "P": {},
+  "why": "baked",
+  "sent": "Comfort is the enemy of growth."
+ },
+ {
+  "layout": "bars",
+  "kicker": "THE PROBLEM",
+  "label": "CHALLENGE MAKES YOU GROW",
+  "P": {},
+  "why": "baked",
+  "sent": "You only grow when you are challenged."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "OBSTACLES REWIRE YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "When you face obstacles, your brain adapts and becomes stronger."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE IDEA",
+  "label": "NEUROPLASTICITY",
+  "P": {},
+  "why": "baked",
+  "sent": "This is neuroplasticity."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE IDEA",
+  "label": "AVOID PAIN, STAY WEAK",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "If you avoid pain, you stay weak."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE IDEA",
+  "label": "EMBRACE THE STRUGGLE",
+  "P": {},
+  "why": "baked",
+  "sent": "Embrace the struggle."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE FIX",
+  "label": "PAIN NOW, STRENGTH LATER",
+  "P": {},
+  "why": "baked",
+  "sent": "The pain you feel today is the strength you will feel tomorrow."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE TAKEAWAY",
+  "label": "STRUGGLE IS A FEATURE",
+  "P": {},
+  "why": "baked",
+  "sent": "Struggle is a feature, not a bug."
+ }
+]

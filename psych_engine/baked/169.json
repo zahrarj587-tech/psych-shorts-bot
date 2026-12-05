@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "price",
+  "kicker": "THE HOOK",
+  "label": "WHY BUY THE ROLEX",
+  "P": {},
+  "why": "baked",
+  "sent": "You don't buy the Rolex because it tells time better."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE PROBLEM",
+  "label": "BUYING STATUS",
+  "P": {},
+  "why": "baked",
+  "sent": "You buy it to show status."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "A RACE YOU CAN'T WIN",
+  "P": {},
+  "why": "baked",
+  "sent": "But status is a race you can never win."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "BUY YOUR FREEDOM",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop buying status symbols and start buying your freedom."
+ }
+]

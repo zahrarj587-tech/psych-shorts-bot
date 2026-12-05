@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "LOW SKILL, HIGH BELIEF",
+  "P": {},
+  "why": "baked",
+  "sent": "People with low ability often overestimate their competence."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE PROBLEM",
+  "label": "DUNNING-KRUGER EFFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the Dunning-Kruger effect."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "UNKNOWN UNKNOWNS",
+  "P": {},
+  "why": "baked",
+  "sent": "When you know very little, you don't know what you don't know, leading to false confidence."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE FIX",
+  "label": "LEARNING HUMBLES YOU",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "As you learn more, you realize how vast the subject is, and your confidence drops."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "MASTERY NEEDS HUMILITY",
+  "P": {},
+  "why": "baked",
+  "sent": "True mastery comes from recognizing your own ignorance."
+ }
+]

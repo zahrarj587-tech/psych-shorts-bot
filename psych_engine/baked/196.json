@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "grid",
+  "kicker": "THE HOOK",
+  "label": "WRITE DOWN YOUR FEARS",
+  "P": {},
+  "why": "baked",
+  "sent": "Write down your worst fears."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "WHAT'S THE WORST CASE?",
+  "P": {},
+  "why": "baked",
+  "sent": "What's the worst that could happen?"
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "THE WORST IS SURVIVABLE",
+  "P": {},
+  "why": "baked",
+  "sent": "You will realize the worst-case scenario is survivable."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE TAKEAWAY",
+  "label": "FEAR IS A LIAR",
+  "P": {},
+  "why": "baked",
+  "sent": "Fear is a liar."
+ }
+]

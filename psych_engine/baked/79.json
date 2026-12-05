@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "versus",
+  "kicker": "THE HOOK",
+  "label": "THE DOUBLE STANDARD",
+  "P": {},
+  "why": "baked",
+  "sent": "In a toxic relationship, there is a huge double standard."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE PROBLEM",
+  "label": "THEIR RULES VS YOURS",
+  "P": {},
+  "why": "baked",
+  "sent": "They can do whatever they want, but if you do the same, you are the bad guy."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "RESPECT GIVEN, NONE BACK",
+  "P": {},
+  "why": "baked",
+  "sent": "They demand respect but give you none."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "LOYALTY, THEN BETRAYAL",
+  "P": {},
+  "why": "baked",
+  "sent": "They expect loyalty but betray you."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "STOP PLAYING THEIR GAME",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop playing by their rules."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE TAKEAWAY",
+  "label": "A HOSTAGE SITUATION",
+  "P": {},
+  "why": "baked",
+  "sent": "A relationship without mutual respect is not a relationship; it's a hostage situation."
+ }
+]

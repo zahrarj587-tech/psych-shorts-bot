@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "bars",
+  "kicker": "THE HOOK",
+  "label": "THE 80/20 RULE",
+  "P": {},
+  "why": "baked",
+  "sent": "The 80/20 rule states that 80% of your relationship satisfaction comes from 20% of your partner's actions."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE PROBLEM",
+  "label": "CHASING THE MISSING 20",
+  "P": {},
+  "why": "baked",
+  "sent": "But often, people leave a good 80% to chase a missing 20% with someone else."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "NO ONE IS PERFECT",
+  "P": {},
+  "why": "baked",
+  "sent": "No one is perfect."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "KEEP A GREAT CONNECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "Don't ruin a great connection for a fantasy."
+ }
+]

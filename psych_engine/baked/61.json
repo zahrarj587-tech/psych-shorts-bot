@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE HOOK",
+  "label": "PEOPLE SHOW WHO THEY ARE",
+  "P": {},
+  "why": "baked",
+  "sent": "People will tell you exactly who they are, but they use actions, not words."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE PROBLEM",
+  "label": "WATCH THE PATTERN",
+  "P": {},
+  "why": "baked",
+  "sent": "If they show up late, if they ignore your messages, if they only call when they need something, pay attention."
+ },
+ {
+  "layout": "speech",
+  "kicker": "THE IDEA",
+  "label": "ACTIONS ARE THE LANGUAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "Actions are the only language that matters."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE TAKEAWAY",
+  "label": "WORDS VS ACTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop listening to what they say; watch what they do."
+ }
+]

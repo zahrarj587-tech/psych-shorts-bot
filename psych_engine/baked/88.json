@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "target",
+  "kicker": "THE HOOK",
+  "label": "THE FIRST RED FLAG",
+  "P": {},
+  "why": "baked",
+  "sent": "The first time someone shows you a red flag, it's a warning."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE PROBLEM",
+  "label": "THE SECOND IS A CHOICE",
+  "P": {},
+  "why": "baked",
+  "sent": "The second time, it's a choice."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "WE IGNORE WHAT WE SEE",
+  "P": {},
+  "why": "baked",
+  "sent": "Toxic people always tell you who they are, but we ignore it because we want to see the best in them."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP DATING POTENTIAL",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop dating potential."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE FIX",
+  "label": "DATE THE REALITY",
+  "P": {},
+  "why": "baked",
+  "sent": "Date the reality."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "BELIEVE THEM, WALK AWAY",
+  "P": {},
+  "why": "baked",
+  "sent": "If they show you disrespect, believe them and walk away."
+ }
+]

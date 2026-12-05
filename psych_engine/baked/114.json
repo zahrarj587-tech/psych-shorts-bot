@@ -1,0 +1,58 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "YOU BLOCK YOURSELF",
+  "P": {},
+  "why": "baked",
+  "sent": "You are the only person standing in your way."
+ },
+ {
+  "layout": "battery",
+  "kicker": "THE PROBLEM",
+  "label": "YOU WANT TO LOSE WEIGHT",
+  "P": {},
+  "why": "baked",
+  "sent": "You say you want to lose weight, but you eat junk food."
+ },
+ {
+  "layout": "stopwatch",
+  "kicker": "THE IDEA",
+  "label": "YOU WANT A BUSINESS",
+  "P": {},
+  "why": "baked",
+  "sent": "You say you want to build a business, but you procrastinate."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE IDEA",
+  "label": "THIS IS SELF-SABOTAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is self-sabotage."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE IDEA",
+  "label": "FEAR OF BOTH OUTCOMES",
+  "P": {},
+  "why": "baked",
+  "sent": "You are afraid of success, or afraid of failing."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "FACE YOUR FEARS",
+  "P": {},
+  "why": "baked",
+  "sent": "Face your fears."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU CAN CHANGE",
+  "P": {},
+  "why": "baked",
+  "sent": "You have the power to change."
+ }
+]

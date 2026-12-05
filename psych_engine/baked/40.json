@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "SCROLLING FAKE LIVES",
+  "P": {},
+  "why": "baked",
+  "sent": "You scroll through Instagram looking at fake lives, feeling lonely and left out."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "EVERYONE'S LONELY",
+  "P": {},
+  "why": "baked",
+  "sent": "The irony is, everyone else is just as lonely as you are."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THEY FAKE IT BETTER",
+  "P": {},
+  "why": "baked",
+  "sent": "They are just faking it better."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "DISCONNECT TO CONNECT",
+  "P": {},
+  "why": "baked",
+  "sent": "Disconnect to connect."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE TAKEAWAY",
+  "label": "REAL LIFE IS OFFLINE",
+  "P": {},
+  "why": "baked",
+  "sent": "Real life happens outside the screen."
+ }
+]

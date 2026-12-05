@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "paths",
+  "kicker": "THE HOOK",
+  "label": "TOO MANY OPTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "More options don't make you happier."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE PROBLEM",
+  "label": "FEAR OF CHOOSING WRONG",
+  "P": {},
+  "why": "baked",
+  "sent": "They make you more afraid of choosing wrong."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE IDEA",
+  "label": "EVERY CHOICE HAS A COST",
+  "P": {},
+  "why": "baked",
+  "sent": "With endless choices, every decision carries the weight of all the ones you didn't pick."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TAKEAWAY",
+  "label": "FEWER, CLEARER OPTIONS",
+  "P": {},
+  "why": "baked",
+  "sent": "Fewer, clearer options lead to faster decisions and less regret afterward."
+ }
+]

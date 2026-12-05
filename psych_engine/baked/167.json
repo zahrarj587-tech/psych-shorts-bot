@@ -1,0 +1,44 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE HOOK",
+  "label": "A SHOPPING DOPAMINE HIT",
+  "P": {},
+  "why": "baked",
+  "sent": "Shopping gives you a temporary dopamine hit."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE PROBLEM",
+  "label": "BUYING TO FEEL BETTER",
+  "P": {},
+  "why": "baked",
+  "sent": "When you feel sad, you buy things to feel better."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "JOY FADES, DEBT STAYS",
+  "P": {},
+  "why": "baked",
+  "sent": "But the joy lasts a day, and the debt lasts a year."
+ },
+ {
+  "layout": "loop",
+  "kicker": "THE FIX",
+  "label": "RETAIL THERAPY TRAP",
+  "P": {},
+  "why": "baked",
+  "sent": "Retail therapy is a trap."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE TAKEAWAY",
+  "label": "CASH WON'T FIX FEELINGS",
+  "P": {
+   "coins": true
+  },
+  "why": "baked",
+  "sent": "If you want to be rich, stop using money to fix your emotions."
+ }
+]

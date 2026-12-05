@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "timepass",
+  "kicker": "THE HOOK",
+  "label": "TIME SPEEDS UP",
+  "P": {},
+  "why": "baked",
+  "sent": "As you get older, time feels like it's speeding up."
+ },
+ {
+  "layout": "brain",
+  "kicker": "THE PROBLEM",
+  "label": "LESS NEW TO PROCESS",
+  "P": {},
+  "why": "baked",
+  "sent": "This is because your brain has less new information to process."
+ },
+ {
+  "layout": "paths",
+  "kicker": "THE IDEA",
+  "label": "BREAK YOUR ROUTINE",
+  "P": {},
+  "why": "baked",
+  "sent": "To slow down time, break your routine."
+ },
+ {
+  "layout": "steps",
+  "kicker": "THE FIX",
+  "label": "TRY NEW THINGS",
+  "P": {},
+  "why": "baked",
+  "sent": "Try new things."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE TAKEAWAY",
+  "label": "TIME STRETCHES",
+  "P": {},
+  "why": "baked",
+  "sent": "Make your brain work, and time will stretch."
+ }
+]

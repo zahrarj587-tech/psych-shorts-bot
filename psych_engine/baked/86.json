@@ -1,0 +1,50 @@
+[
+ {
+  "layout": "target",
+  "kicker": "THE HOOK",
+  "label": "IF THEY WANTED TO",
+  "P": {},
+  "why": "baked",
+  "sent": "If they wanted to, they would."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE PROBLEM",
+  "label": "THE GOLDEN RULE",
+  "P": {},
+  "why": "baked",
+  "sent": "This is the golden rule of modern dating."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE IDEA",
+  "label": "LEFT ON READ",
+  "P": {},
+  "why": "baked",
+  "sent": "If someone leaves you on read, gives one-word answers, or never initiates plans, they are just not that into you."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP MAKING EXCUSES",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop making excuses for them."
+ },
+ {
+  "layout": "hourglass",
+  "kicker": "THE FIX",
+  "label": "YOUR TIME HAS VALUE",
+  "P": {},
+  "why": "baked",
+  "sent": "Your time is valuable."
+ },
+ {
+  "layout": "versus",
+  "kicker": "THE TAKEAWAY",
+  "label": "MATCH THEIR ENERGY",
+  "P": {},
+  "why": "baked",
+  "sent": "Match their energy, or better yet, walk away and find someone who matches your effort."
+ }
+]

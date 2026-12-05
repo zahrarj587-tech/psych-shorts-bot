@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "wall",
+  "kicker": "THE HOOK",
+  "label": "HARD WORK IS A LIE",
+  "P": {},
+  "why": "baked",
+  "sent": "Hard work is a lie."
+ },
+ {
+  "layout": "stack",
+  "kicker": "THE PROBLEM",
+  "label": "DITCHES DON'T MAKE RICH",
+  "P": {},
+  "why": "baked",
+  "sent": "You can work 18 hours a day digging a ditch, but you won't be a millionaire."
+ },
+ {
+  "layout": "key",
+  "kicker": "THE IDEA",
+  "label": "THE KEY IS LEVERAGE",
+  "P": {},
+  "why": "baked",
+  "sent": "The key is leverage."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "WORK SMART",
+  "P": {},
+  "why": "baked",
+  "sent": "Work smart."
+ }
+]

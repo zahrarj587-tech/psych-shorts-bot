@@ -1,0 +1,42 @@
+[
+ {
+  "layout": "network",
+  "kicker": "THE HOOK",
+  "label": "TRUST NEEDS OPENNESS",
+  "P": {},
+  "why": "baked",
+  "sent": "Trust is not built on words; it's built on vulnerability."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE PROBLEM",
+  "label": "SHARE FEARS AND FLAWS",
+  "P": {},
+  "why": "baked",
+  "sent": "When you share your fears and flaws, and the other person accepts them, trust is formed."
+ },
+ {
+  "layout": "price",
+  "kicker": "THE IDEA",
+  "label": "JUST A TRANSACTION",
+  "P": {},
+  "why": "baked",
+  "sent": "A relationship without vulnerability is just a transaction."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE FIX",
+  "label": "OPEN UP TO THE RIGHT ONE",
+  "P": {},
+  "why": "baked",
+  "sent": "Learn to open up to the right person."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE TAKEAWAY",
+  "label": "CONNECTION TAKES RISK",
+  "P": {},
+  "why": "baked",
+  "sent": "True connection requires risk."
+ }
+]

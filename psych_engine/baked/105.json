@@ -1,0 +1,66 @@
+[
+ {
+  "layout": "timepass",
+  "kicker": "THE HOOK",
+  "label": "THE PAST LOOKS BETTER",
+  "P": {},
+  "why": "baked",
+  "sent": "We remember the past as better than it actually was."
+ },
+ {
+  "layout": "timepass",
+  "kicker": "THE PROBLEM",
+  "label": "ROSY RETROSPECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "This is Rosy Retrospection."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "PAIN GETS FORGOTTEN",
+  "P": {},
+  "why": "baked",
+  "sent": "We forget the pain and remember the happiness."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE IDEA",
+  "label": "YOU MISS YOUR EX",
+  "P": {},
+  "why": "baked",
+  "sent": "That's why you miss your ex or your childhood."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE IDEA",
+  "label": "THE PAST IS A FANTASY",
+  "P": {},
+  "why": "baked",
+  "sent": "But the past is a fantasy."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE IDEA",
+  "label": "STOP LIVING IN THE PAST",
+  "P": {},
+  "why": "baked",
+  "sent": "Stop living in the past."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE FIX",
+  "label": "CREATE A BETTER PRESENT",
+  "P": {},
+  "why": "baked",
+  "sent": "Create a better present."
+ },
+ {
+  "layout": "curve",
+  "kicker": "THE TAKEAWAY",
+  "label": "THE BEST DAYS ARE AHEAD",
+  "P": {},
+  "why": "baked",
+  "sent": "The best days are ahead of you."
+ }
+]
