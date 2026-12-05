@@ -1,0 +1,54 @@
+name: Trial render (no publish)
+
+# Manual only. Renders the trial story ideas and keeps the mp4s as a downloadable artifact.
+# It has no YouTube step, no commit and no push, so nothing can be published from this workflow.
+
+permissions:
+  contents: read
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Idea ids to render (space separated)'
+        default: '9001 9002 9003'
+      workers:
+        description: 'Parallel frame workers'
+        default: '4'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fontconfig
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install edge-tts Pillow
+
+      - name: Render trial videos
+        env:
+          TRIAL_IDS: ${{ inputs.ids }}
+          TRIAL_WORKERS: ${{ inputs.workers }}
+        run: python scripts/render_trial.py $TRIAL_IDS
+
+      - name: Upload trial videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trial-videos
+          path: output/trial_*.mp4
+          if-no-files-found: error

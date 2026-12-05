@@ -1,0 +1,66 @@
+[
+ {
+  "layout": "speech",
+  "kicker": "THE STORY",
+  "label": "A BAD INFLUENCE",
+  "P": {},
+  "why": "baked",
+  "sent": "Lena's boyfriend called her friends a bad influence."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE STORY",
+  "label": "HE CALLED IT PROTECTION",
+  "P": {},
+  "why": "baked",
+  "sent": "At first she thought he was protecting her."
+ },
+ {
+  "layout": "network",
+  "kicker": "THE STORY",
+  "label": "HER CIRCLE SHRANK",
+  "P": {},
+  "why": "baked",
+  "sent": "Then the invitations stopped, and her circle shrank."
+ },
+ {
+  "layout": "crowd",
+  "kicker": "THE TURN",
+  "label": "NO ONE LEFT TO CALL",
+  "P": {},
+  "why": "baked",
+  "sent": "She could not name one person she could call."
+ },
+ {
+  "layout": "phone",
+  "kicker": "THE TURN",
+  "label": "SHE CALLED HER SISTER",
+  "P": {},
+  "why": "baked",
+  "sent": "One night she called her sister and told her everything."
+ },
+ {
+  "layout": "door",
+  "kicker": "THE TURN",
+  "label": "HER SISTER CAME",
+  "P": {},
+  "why": "baked",
+  "sent": "Her sister drove over and sat with her."
+ },
+ {
+  "layout": "couple",
+  "kicker": "THE LESSON",
+  "label": "LOVE NEVER TRAPS YOU",
+  "P": {},
+  "why": "baked",
+  "sent": "Love never asks you to disappear so it can feel safe."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "NEVER MAKES YOU SMALLER",
+  "P": {},
+  "why": "baked",
+  "sent": "Here is the lesson, someone who loves you never makes your world smaller."
+ }
+]

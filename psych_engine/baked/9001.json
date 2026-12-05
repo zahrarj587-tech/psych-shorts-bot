@@ -1,0 +1,68 @@
+[
+ {
+  "layout": "phone",
+  "kicker": "THE STORY",
+  "label": "THE VOICEMAIL",
+  "P": {},
+  "why": "baked",
+  "sent": "Maya kept her father's voicemail for two years."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE STORY",
+  "label": "SHE COULD NOT DELETE IT",
+  "P": {},
+  "why": "baked",
+  "sent": "She never played it, but she could not delete it."
+ },
+ {
+  "layout": "mask",
+  "kicker": "THE STORY",
+  "label": "SHE SAID SHE WAS FINE",
+  "P": {},
+  "why": "baked",
+  "sent": "Everyone told her to move on, so she smiled and said nothing."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE TURN",
+  "label": "THE NIGHT SHE PLAYED IT",
+  "P": {},
+  "why": "baked",
+  "sent": "One night she pressed play and cried for an hour."
+ },
+ {
+  "layout": "sprout",
+  "kicker": "THE TURN",
+  "label": "LIGHTER, NOT WORSE",
+  "P": {},
+  "why": "baked",
+  "sent": "The next morning she felt lighter, not worse."
+ },
+ {
+  "layout": "wall",
+  "kicker": "THE LESSON",
+  "label": "IT DOES NOT LEAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "Grief does not leave when you ignore it."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE LESSON",
+  "label": "IT GETS HEAVIER",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "It waits, and it gets heavier."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU LEARN TO CARRY IT",
+  "P": {},
+  "why": "baked",
+  "sent": "Remember this, you never get over a loss, you learn to carry it."
+ }
+]

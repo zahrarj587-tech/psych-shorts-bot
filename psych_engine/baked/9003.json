@@ -1,0 +1,68 @@
+[
+ {
+  "layout": "crowd",
+  "kicker": "THE STORY",
+  "label": "HIS CHEST TIGHTENED",
+  "P": {},
+  "why": "baked",
+  "sent": "Omar felt his chest tighten in a meeting."
+ },
+ {
+  "layout": "funnel",
+  "kicker": "THE STORY",
+  "label": "THE ROOM CLOSED IN",
+  "P": {},
+  "why": "baked",
+  "sent": "His thoughts raced and the room closed in."
+ },
+ {
+  "layout": "lock",
+  "kicker": "THE STORY",
+  "label": "HE STAYED IN THE CHAIR",
+  "P": {},
+  "why": "baked",
+  "sent": "He wanted to run, but he stayed in the chair."
+ },
+ {
+  "layout": "pulse",
+  "kicker": "THE TURN",
+  "label": "HE BREATHED OUT",
+  "P": {},
+  "why": "baked",
+  "sent": "He pressed both feet flat on the floor and breathed out."
+ },
+ {
+  "layout": "target",
+  "kicker": "THE TURN",
+  "label": "NAME FIVE THINGS",
+  "P": {},
+  "why": "baked",
+  "sent": "Then he named five things he could see in the room."
+ },
+ {
+  "layout": "ripple",
+  "kicker": "THE TURN",
+  "label": "THE WAVE PASSED",
+  "P": {},
+  "why": "baked",
+  "sent": "The wave rose, peaked, and passed through him."
+ },
+ {
+  "layout": "bars_down",
+  "kicker": "THE LESSON",
+  "label": "WAVES ALWAYS COME DOWN",
+  "P": {
+   "down": true
+  },
+  "why": "baked",
+  "sent": "Panic is a wave, and waves always come down."
+ },
+ {
+  "layout": "shield",
+  "kicker": "THE TAKEAWAY",
+  "label": "YOU CAN RIDE THE WAVE",
+  "P": {},
+  "why": "baked",
+  "sent": "The takeaway, you cannot fight the wave, but you can ride it."
+ }
+]
