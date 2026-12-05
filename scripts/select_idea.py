@@ -338,7 +338,7 @@ def main():
 
     idea = generate(titles)
     if idea:
-        new_id = max([i.get("id", 0) for i in pool] + [0]) + 1
+        new_id = max([i.get("id", 0) for i in pool] + [p.get("id", 0) for p in published if isinstance(p, dict)] + [0]) + 1
         idea = {
             "id": new_id,
             "title": " ".join(idea["title"].split()),
