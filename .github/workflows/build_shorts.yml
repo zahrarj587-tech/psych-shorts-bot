@@ -14,11 +14,11 @@ on:
         options: [private, unlisted, public]
         default: 'private'
   schedule:
-    - cron: '0 14 * * *'   # = 4م بتوقيت القاهرة تقريبًا
-    - cron: '0 16 * * *'
-    - cron: '0 18 * * *'   # = 8م بتوقيت القاهرة تقريبًا
-    - cron: '0 21 * * *'
-    - cron: '0 23 * * *'   # = 1ص بتوقيت القاهرة تقريبًا
+    - cron: '0 12 * * *'   # 7am New York
+    - cron: '0 15 * * *'   # 10am New York
+    - cron: '0 18 * * *'   # 1pm New York
+    - cron: '0 22 * * *'   # 5pm New York
+    - cron: '0 1 * * *'   # 8pm New York
 
 jobs:
   build:
