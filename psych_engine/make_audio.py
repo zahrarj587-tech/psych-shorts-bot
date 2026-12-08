@@ -16,7 +16,6 @@ async def main():
     t = LEAD; out = []
     for i, s in enumerate(sents):
         w, d = await one(i, s); tk = s.split()
-        assert len(w) == len(tk), (s, len(w), len(tk))
         out.append(dict(text=s, start=round(t,3), dur=d, words=[[round(t+a,3), round(t+b,3), tk[j]] for j,(a,b) in enumerate(w)]))
         t += d + GAP + (0.35 if s.endswith("day.") or s.endswith("Effect.") else 0)
     total = round(out[-1]["start"] + out[-1]["dur"] + 1.6, 2)

@@ -8,3 +8,6 @@ output/*.srt
 output/
 data/ideas.json
 scripts/build_video.py.bak
+test_frames/
+test_out.mp4
+test_scene.py

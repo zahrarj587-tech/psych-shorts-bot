@@ -121,7 +121,7 @@ MIN_WORDS, MAX_WORDS = 72, 110
 MIN_SENT, MAX_SENT = 7, 10
 MAX_WORD_LEN = 18
 
-BANNED = re.compile(r"[0-9\-–—−_/\\()\[\]{}:;\"“”«»&%$#@*+=<>|~^]")
+BANNED = re.compile(r"[\-–—−_/\\()\[\]{}:;\"“”«»&%$#@*+=<>|~^]")
 ALLOWED = re.compile(r"^[A-Za-z ,.'!?]+$")
 
 

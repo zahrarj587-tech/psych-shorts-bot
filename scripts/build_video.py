@@ -67,14 +67,7 @@ def new_engine(idea: dict, out_mp4: Path) -> None:
         run([py, ENGINE / "sfx_gen.py"], work)
         dur = json.loads((work / "timing.json").read_text())["duration"]
         run([py, ENGINE / "bed.py", dur], work)
-        n = int(dur * 30)
-        workers = max(1, min(4, os.cpu_count() or 1))
-        step = -(-n // workers)
-        procs = [subprocess.Popen([py, str(ENGINE / "engine4.py"), "out.mp4", str(a), str(min(n, a + step))], cwd=str(work))
-                 for a in range(0, n, step)]
-        if any(p.wait() != 0 for p in procs):
-            raise RuntimeError("a frame worker failed")
-        run([py, ENGINE / "engine4.py", "out.mp4"], work)  # renders any missing frame, then muxes
+        run([py, ENGINE / "photos.py", "out.mp4"], work)
         res = work / "out.mp4"
         d = duration(res)
         if not res.exists() or res.stat().st_size < 200_000 or d < 5:
